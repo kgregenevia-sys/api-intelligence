@@ -2730,6 +2730,9 @@ body #cpPanel.nxb.on{display:flex;animation:nxbIn .22s ease both}
 .nxbResume{margin:4px 0 2px;padding:10px 12px;border-radius:14px;background:rgba(255,205,86,.10);border:1px solid rgba(255,205,86,.45)}
 .nxbResume .t{font-size:13.5px;font-weight:800;color:#ffe3a1;margin-bottom:7px}
 .nxbFoot{display:flex;justify-content:space-between;gap:8px;margin:14px 0 2px;font-size:12px;color:#9aa0c8}
+.nxbLBtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+body #cpPanel.nxb .cpM.nxbLocal{max-width:96%}
+body #cpPanel.nxb .cpM.nxbLocal .mzD{display:block;color:#c9a6ff;font-size:12.5px;font-weight:800;letter-spacing:.2px;margin-bottom:6px}
 .nxbFoot button{background:none;border:0;color:#b9bce0;text-decoration:underline;font:600 12px inherit;cursor:pointer;padding:4px 0}
 /* czat w tym samym dymku */
 body #cpPanel.nxb #cpMsgs{display:flex;flex-direction:column;align-items:stretch;gap:8px;width:auto;padding:6px 0 2px;overflow:visible;max-height:none}
@@ -2991,7 +2994,7 @@ body #cpPanel.nxb #cpSend{height:44px}
     $("#nxbEli",head).onclick=function(){ eli=!eli; ls(K.eli,eli?"1":"0"); this.setAttribute("aria-pressed",eli?"true":"false"); renderHome(); log("eli5",{on:eli}); };
     back.onclick=function(){ p.classList.add("nxbHome"); BODY.scrollTop=0; };
     if(msgs && window.MutationObserver){
-      new MutationObserver(function(){ var has=!!msgs.querySelector(".cpM"); p.classList.toggle("nxbChat",has); if(has){ p.classList.remove("nxbHome"); BODY.scrollTop=BODY.scrollHeight; } }).observe(msgs,{childList:true,subtree:true,characterData:true});
+      new MutationObserver(function(){ assist(msgs); var has=!!msgs.querySelector(".cpM"); p.classList.toggle("nxbChat",has); if(has){ p.classList.remove("nxbHome"); BODY.scrollTop=BODY.scrollHeight; } }).observe(msgs,{childList:true,subtree:true,characterData:true});
     }
     renderHome();
     return true;
@@ -3044,6 +3047,57 @@ body #cpPanel.nxb #cpSend{height:44px}
   function open(){ if(!setup()) return; hideHi(); renderHome(); if(typeof window.nxbToggle==="function") window.nxbToggle(true); else P.classList.add("on"); P.classList.remove("nxbHome"); log("open"); }
   function close(){ if(typeof window.nxbToggle==="function") window.nxbToggle(false); else if(P) P.classList.remove("on"); }
   NXB.onToggle=function(o){ if(o){ if(S.flow){ log("flow_to_panel",{f:S.flow,i:S.i}); hideAll(); S.flow=null; S.steps=null; } setup(); hideHi(); renderHome(); var b=$("#cpBtn"); if(b) b.classList.remove("nxbCall"); } };
+
+
+  /* ------- czat bez logowania: Mózg odpowiada z własnej wiedzy + strzałką pokazuje logowanie ------- */
+  var STOP=" jak jaki jaka jakie jakiego jakim czy co to jest jest do dla na we w z i a o sie się mi mnie moje moj mój api apis wybrac wybrać polsce polska polski odpowiedz odpowiedź zdaniach zdania prosze proszę chce chcę mam ktore które ktory który najlepsze najlepszy dobre dobry potrzebuje potrzebuję szukam ".split(" ");
+  var MODKW={rank:["ranking","lista api","porówna","porowna"],deep:["top 30","top30"],combos:["kombinac","zestaw"],aiarch:["architekt","diagram"],builder:["business builder","plan biznes","pomysł na biznes","pomysl na biznes"],roi:["roi","opłaca","oplaca","zwrot","kalkulat"],audit:["audyt"],road:["roadmap","harmonogram","plan wdro"],library:["bibliotek","szablon"],market:["marketplace","odsprzeda"],money:["monetyz","zarobi","przychód","przychod","mrr"],stripe:["cennik","ile kosztuje nexion","abonament","subskryp","kupić plan","kupic plan"],account:["zaloguj","logowan","konto","moje projekty"],set:["ustawien"]};
+  var LOGIN=[{mod:"account", sel:'#nxLgEmail', act:"input", title:"Zaloguj się w 30 sekund", text:"Wpisz tu swój e-mail. Bez hasła — dostaniesz kod na maila. Po zalogowaniu czat AI odpowie na każde pytanie i zapisze Twoje projekty.", kid:"Wpisz tu swój e-mail. Hasło nie jest potrzebne — przyjdzie kod na maila."},
+             {mod:"account", sel:'#nxLgSend', act:"click", title:"Kliknij „Wyślij kod”", text:"Kod przyjdzie mailem w minutę (zajrzyj też do SPAM). Wpisz go w pole, które się pojawi — i gotowe.", kid:"Kliknij. Potem przepisz kod z maila."}];
+  FLOWS.__login={t:"Logowanie", steps:LOGIN};
+  function localAnswer(q){
+    var s=(q||"").toLowerCase(), parts=[], btns=[], k, i, mod=null, hit=null;
+    for(k in SL){ if(k.length>2 && s.indexOf(k)>-1){ hit=k; break; } }
+    if(hit && /co to|czym jest|co znaczy|wyjaśnij|wyjasnij|wytłumacz|wytlumacz|co oznacza|jak dzia/.test(s)) parts.push('<b>'+esc(hit.toUpperCase())+'</b> — '+esc(SL[hit]));
+    for(k in MODKW){ for(i=0;i<MODKW[k].length;i++){ if(s.indexOf(MODKW[k][i])>-1){ mod=k; break; } } if(mod) break; }
+    var apis=[], words=[];
+    try{
+      words=s.replace(/[^a-ząćęłńóśźż0-9 ]/g," ").split(/\s+/).filter(function(w){ return w.length>=3 && STOP.indexOf(w)<0; });
+      var D=window.__API_DATA__||[];
+      if(words.length) apis=D.map(function(a){ var hay=(a.n+" "+(a.u||"")+" "+(a.c||"")).toLowerCase(), h=0; words.forEach(function(w){ if(hay.indexOf(w)>-1) h++; }); return {a:a,h:h}; })
+        .filter(function(x){ return x.h>0; }).sort(function(x,y){ return (y.h-x.h)||((y.a.sc||0)-(x.a.sc||0)); }).slice(0,3);
+    }catch(_){}
+    if(apis.length && !(parts.length && !mod)){
+      parts.push('Z katalogu NEXION pasują: '+apis.map(function(x){ return '<b>'+esc(x.a.n)+'</b> (ocena '+(x.a.sc||"—")+(x.a.free?', jest darmowy plan':'')+') — '+esc(x.a.u||""); }).join('; ')+'.');
+      btns.push('<button type="button" class="nxbSm g" data-l="rank" data-q="'+esc(apis[0].a.n)+'">🔎 Pokaż w Rankingu</button>');
+    }
+    if(mod && MOD[mod]){ parts.push('To robisz w sekcji <b>'+esc(MOD[mod].n)+'</b>: '+terms(MOD[mod].zrob)); btns.push('<button type="button" class="nxbSm g" data-l="here" data-m="'+mod+'">👉 Pokaż mi strzałką</button>'); }
+    if(!parts.length) parts.push('Tego nie wiem bez logowania. Wybierz coś z menu przewodnika albo zaloguj się — wtedy odpowie Ci pełny czat AI.');
+    btns.push('<button type="button" class="nxbSm" data-l="login">🔑 Pokaż, gdzie się zalogować</button>');
+    return '<span class="mzD">Bez logowania odpowiadam z mojej wiedzy:</span>'+parts.join('<br><br>')+'<div class="nxbLBtns">'+btns.join('')+'</div>';
+  }
+  function assist(msgs){
+    try{
+      msgs.querySelectorAll(".cpM.a:not([data-nxb])").forEach(function(m){
+        m.setAttribute("data-nxb","1");
+        if(!/zaloguj si/i.test(m.textContent||"")) return;
+        var u=m.previousElementSibling; while(u && !(u.classList.contains("cpM") && u.classList.contains("u"))) u=u.previousElementSibling;
+        var d=document.createElement("div"); d.className="cpM a nxbLocal"; d.setAttribute("data-nxb","1");
+        d.innerHTML=localAnswer(u?u.textContent:"");
+        m.parentNode.insertBefore(d,m.nextSibling); m.style.display="none";
+        d.addEventListener("click",function(e){ var b=e.target.closest("[data-l]"), x=e.target.closest(".nxbTerm"); 
+          if(x){ var k=x.getAttribute("data-t"); var w=d.querySelector(".nxbWhyBox"); if(w) w.remove(); var bx=document.createElement("div"); bx.className="nxbWhyBox"; bx.innerHTML="<b>"+esc(x.textContent)+"</b> — "+esc(SL[k]||""); d.appendChild(bx); return; }
+          if(!b) return; var a=b.getAttribute("data-l");
+          if(a==="login") startFlow("__login");
+          else if(a==="here") hereFlow(b.getAttribute("data-m"));
+          else if(a==="rank"){ var qv=b.getAttribute("data-q"); goMod("rank"); setTimeout(function(){ var qi=$("#q"); if(qi){ qi.value=qv; try{ qi.dispatchEvent(new Event("input",{bubbles:true})); }catch(_){} }
+            FLOWS.__found={t:"Znalezione API", steps:[{mod:"rank", sel:'#tbody tr', title:"Oto pasujące API", text:"Wiersz u góry to najlepsze dopasowanie. Kliknij go, żeby zobaczyć cenę, limity i jak podłączyć.", kid:"Kliknij ten wiersz — zobaczysz szczegóły."}]}; startFlow("__found"); },180); }
+          log("local_btn",{a:a});
+        });
+        log("local_answer");
+      });
+    }catch(_){}
+  }
 
   /* --------------------------- SILNIK PROWADZENIA ------------------------- */
   var built=false, OV,HOLE,RING,ARR,TIP, reduce=false, raf=0;
