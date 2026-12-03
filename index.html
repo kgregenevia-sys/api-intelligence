@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pl">
-<head><script async src="https://mdsvcobwuezriexyqqby.supabase.co/functions/v1/nexion-plus"></script>
+<head><script>window.__nxpZaladowany=true;/* Mózg V3: osobny przewodnik z nexion-plus wyłączony — jeden dymek */</script><script async src="https://mdsvcobwuezriexyqqby.supabase.co/functions/v1/nexion-plus"></script>
 <!--NXBUILD:20260723-083426-->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -2052,7 +2052,7 @@ function boot(){
  go(qp?"stripe":"over");
  setTimeout(()=>$("#loader").classList.add("hide"),350);
  // first run
- if(!localStorage.getItem("apiIntel.seen")){setTimeout(()=>{modal(`<h2>Witaj w NEXION</h2><div class="mut" style="margin:8px 0 14px">Intelligence Terminal: 136 API, 30 analiz, 16 kombinacji, architektura, lejki przychodu, Stripe i roadmapa. Nawiguj sidebarem lub klawiszami <span class="kbd">1</span>–<span class="kbd">0</span>. <span class="kbd">T</span> zmienia motyw, <span class="kbd">?</span> pokaże skróty.</div><button class="btn gold" onclick="closeModal()">Rozpocznij →</button>`);localStorage.setItem("apiIntel.seen","1");},700);}
+ /* first run: powitanie robi Mózg NEXION (jeden dymek) */
  console.log("[API Intelligence] boot:",API_DATA.length,"API,",Object.keys(DEEP).length,"analiz,",COMBOS.length,"kombinacji");
 }
 document.addEventListener("DOMContentLoaded",boot);
@@ -2324,30 +2324,6 @@ window.__COMBOS__ = [
    +"#cpSend:disabled{opacity:.45;cursor:default}"
    +"@media(max-width:520px){#cpPanel{right:16px;bottom:calc(196px + env(safe-area-inset-bottom));width:min(320px,calc(100vw - 32px))}}"
    +"@media(prefers-reduced-motion:reduce){#cpBtn *,.cpM,.mzPisze i{animation:none!important}}"
-   +"#mzZas{position:fixed;inset:0;z-index:99990;display:none}"
-   +"#mzZas.on{display:block}"
-   +"#mzDziura{position:absolute;border-radius:14px;box-shadow:0 0 0 9999px rgba(4,6,12,.84);transition:all .34s cubic-bezier(.34,1.3,.5,1);pointer-events:none}"
-   +"#mzObwod{position:absolute;border-radius:14px;border:2px solid var(--mzNow);pointer-events:none;box-shadow:0 0 22px color-mix(in srgb,var(--mzNow) 75%,transparent);transition:all .34s cubic-bezier(.34,1.3,.5,1)}"
-   +"#mzObwod::after{content:'';position:absolute;inset:-6px;border-radius:18px;border:2px solid var(--mzNow);opacity:0;animation:mzPuls 1.8s ease infinite}"
-   +"@keyframes mzPuls{0%{opacity:.7;transform:scale(.96)}100%{opacity:0;transform:scale(1.12)}}"
-   +"#mzStrz{position:fixed;z-index:99992;pointer-events:none;color:var(--mzNow);filter:drop-shadow(0 0 8px var(--mzNow));display:none;transition:left .34s cubic-bezier(.34,1.3,.5,1),top .34s cubic-bezier(.34,1.3,.5,1)}"
-   +"#mzStrz .sw{animation:mzDynda 1.1s ease infinite;display:block}"
-   +"@keyframes mzDynda{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}"
-   +"#mzDym{position:fixed;z-index:99993;width:min(310px,calc(100vw - 28px));background:rgba(15,21,38,.97);border:1px solid var(--line2);border-radius:18px;box-shadow:0 20px 54px -14px rgba(0,0,0,.94),0 0 0 1px color-mix(in srgb,var(--mzNow) 30%,transparent);padding:14px 15px 12px;display:none;transition:left .34s cubic-bezier(.34,1.3,.5,1),top .34s cubic-bezier(.34,1.3,.5,1)}"
-   +"#mzDym .gl{display:flex;align-items:center;gap:8px;margin-bottom:7px}"
-   +"#mzDym .gl svg{width:24px;height:24px;flex:0 0 auto}"
-   +"#mzDym .gl .nm{font-family:var(--disp,inherit);font-weight:600;font-size:12.5px}"
-   +"#mzDym .gl .kr{margin-left:auto;font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums}"
-   +"#mzDym .tt{font-family:var(--disp,inherit);font-weight:600;font-size:15.5px;margin-bottom:4px;color:var(--txt)}"
-   +"#mzDym .tx{font-size:13.5px;line-height:1.52;color:#dbe3f2}"
-   +"#mzDym .tx b{color:var(--mzNow);font-family:var(--disp,inherit);font-weight:600}"
-   +"#mzDym .pas{height:3px;border-radius:99px;background:rgba(255,255,255,.09);margin:11px 0 10px;overflow:hidden}"
-   +"#mzDym .pas i{display:block;height:100%;background:var(--mzNow);box-shadow:0 0 10px var(--mzNow);transition:width .34s ease}"
-   +"#mzDym .st{display:flex;gap:7px;align-items:center}"
-   +"#mzDym .st button{border:0;border-radius:11px;padding:9px 14px;font:700 13px/1 var(--font,inherit);cursor:pointer}"
-   +"#mzDym .dalej{background:linear-gradient(135deg,var(--mzNow),color-mix(in srgb,var(--mzNow) 55%,#fff));color:#04060c}"
-   +"#mzDym .wstecz{background:rgba(255,255,255,.06);border:1px solid var(--line)!important;color:var(--mut)}"
-   +"#mzDym .pomin{margin-left:auto;background:none!important;color:var(--dim);font-weight:500!important;padding:9px 4px}"
    +"#cpZal{display:none;gap:6px;flex-wrap:wrap;width:100%;justify-content:flex-end;padding:0 0 2px}"
    +"#cpPanel.on #cpZal.ma{display:flex}"
    +".cpZ{position:relative;background:rgba(11,17,32,.94);border:1px solid var(--line2);border-radius:11px;padding:5px 8px 5px 6px;display:flex;align-items:center;gap:6px;font:500 11.5px/1 var(--font,inherit);color:#dbe3f2;max-width:150px;box-shadow:0 8px 22px -12px rgba(0,0,0,.9)}"
@@ -2369,108 +2345,11 @@ window.__COMBOS__ = [
   var msgs=panel.querySelector("#cpMsgs"), ta=panel.querySelector("#cpTa"), send=panel.querySelector("#cpSend");
   function add(cls,txt){var d=document.createElement("div");d.className="cpM "+cls;d.innerHTML=esc(txt);msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;}
   function ctx(){ try{ if(typeof API_DATA==="undefined"||!API_DATA.length) return ""; return API_DATA.slice().sort(function(a,b){return (b.sc||0)-(a.sc||0);}).slice(0,90).map(function(a){return a.n+" ["+(typeof catName==="function"?catName(a.c):a.c)+" "+(a.sc||"")+"]";}).join("; "); }catch(e){return "";} }
-  function toggle(o){open=(o!=null?o:!open);panel.classList.toggle("on",open);if(open){mzStop();}else{mzStart();}if(open){var MZ_GADKA=[{k:"#9D4EFF",t:"<span class=\"mzD\">Znam te aplikacje na pamiec.</span>Pytaj albo sluchaj."},{k:"#1E7BFF",t:"Przeanalizowalem <b>136 API</b>. Ranking pokazuje, ktore realnie zarabiaja w Polsce &mdash; nie ktore maja ladne logo."},{k:"#00F5D4",t:"<b>AI Business Builder</b> daje 13 rozdzialow. Na koncu workflow n8n, schemat bazy SQL i Edge Function.<br>To pliki do wgrania. Nie opis pliku."},{k:"#00E676",t:"<b>ROI Analyzer</b> powie, czy sie spina, zanim zaplacisz za pierwsze API.<br>Najczesciej mowi \u201enie rob tego\u201d. Dlatego jest najtanszy."},{k:"#FF7A00",t:"<b>Agent Audytu</b> szuka miejsc, gdzie cieknie. Integracje bez limitow kosztow rosna 10&times; razem z ruchem."},{k:"#FFC53D",t:"Score, pelne 136 API i Roadmapa sa w <b>Professional za 349 zl</b>.<br>Starter na sprawdzenie, Enterprise gdy chcesz wdrozenie n8n pod klucz."}];var mzI=0,mzZajety=false,mzTimer=null;function mzKolor(k){document.documentElement.style.setProperty("--mzNow",k);}function mzStare(){var d=msgs.querySelectorAll(".cpM");for(var x=0;x<d.length;x++)d[x].classList.add("stary");while(msgs.children.length>2){msgs.removeChild(msgs.firstElementChild);}}function mzPisz(el,html,done){var kroki=[],buf="",re=/(<[^>]+>|[\s\S])/g,m2;while((m2=re.exec(html))!==null){buf+=m2[0];kroki.push(buf);}var n=0;(function tik(){if(n>=kroki.length){el.innerHTML=html;if(done)done();return;}el.innerHTML=kroki[n]+"<span class=\"mzKur\"></span>";n++;msgs.scrollTop=msgs.scrollHeight;setTimeout(tik,14);})();}function mzDymek(){if(mzZajety||open)return;mzZajety=true;var g=MZ_GADKA[mzI%MZ_GADKA.length];mzI++;mzKolor(g.k);mzStare();var p=document.createElement("div");p.className="cpM a mzPisze";p.innerHTML="<i></i><i></i><i></i>";msgs.appendChild(p);btn.classList.add("busy");setTimeout(function(){p.remove();var d=document.createElement("div");d.className="cpM a";msgs.appendChild(d);mzPisz(d,g.t,function(){btn.classList.remove("busy");mzZajety=false;});},750);}function mzStart(){if(mzTimer)return;mzTimer=setInterval(mzDymek,7000);setTimeout(mzDymek,900);}function mzStop(){clearInterval(mzTimer);mzTimer=null;}if(!msgs.children.length){mzStare();}ta.focus();}}
+  function toggle(o){open=(o!=null?o:!open);panel.classList.toggle("on",open);try{if(window.NXB&&window.NXB.onToggle)window.NXB.onToggle(open);}catch(_e){}}
+  window.nxbToggle=toggle;
   
-  /* ======== PRZEWODNIK PO APLIKACJI ======== */
-  var MZ_MOZG='<svg viewBox="0 0 200 200"><path class="mzKora" style="stroke-width:11" d="M76 44c-20 0-32 12-32 26 -14 4-20 14-20 26 0 12 8 20 18 24 -2 16 8 28 24 28 6 10 18 16 30 12"/><path class="mzKora" style="stroke-width:11" d="M124 44c20 0 32 12 32 26 14 4 20 14 20 26 0 12-8 20-18 24 2 16-8 28-24 28 -6 10-18 16-30 12"/><path class="mzPien" style="stroke-width:8" d="M100 40v116"/></svg>';
-  var MZ_TRASA=[
-   {k:"#9D4EFF",cel:null,mod:null,tt:"Cześć. Jestem Mózg.",
-    tx:"Znam tę aplikację na wylot i pokażę Ci ją w <b>minutę</b>.<br><br>Będę podświetlał, gdzie klikać. Możesz przerwać w każdej chwili."},
-   {k:"#9D4EFF",cel:"#side",mod:null,tt:"Tu jest całe menu",
-    tx:"Czternaście modułów. Nie musisz znać wszystkich — pokażę Ci <b>siedem</b>, które robią robotę."},
-   {k:"#1E7BFF",cel:'.navbtn[data-id="rank"]',mod:"rank",tt:"Ranking API",
-    tx:"<b>136 API</b> ocenionych pod kątem tego, czy realnie zarabiają w Polsce — nie które mają ładne logo."},
-   {k:"#00F5D4",cel:'.navbtn[data-id="deep"]',mod:"deep",tt:"TOP 30",
-    tx:"Trzydzieści najlepszych rozebranych na części: <b>koszt, limity, czas wdrożenia</b>."},
-   {k:"#00F5D4",cel:'.navbtn[data-id="combos"]',mod:"combos",tt:"Kombinacje API",
-    tx:"Bo pieniądze są zwykle <b>w parach</b>, nie w pojedynczych usługach."},
-   {k:"#9D4EFF",cel:'.navbtn[data-id="builder"]',mod:"builder",tt:"AI Business Builder — serce",
-    tx:"Wpisujesz pomysł, dostajesz <b>13 rozdziałów</b>: architekturę, MVP, plan wdrożenia, a na końcu workflow n8n, schemat bazy SQL i Edge Function.<br><br>To pliki do wgrania. Nie opis pliku."},
-   {k:"#00E676",cel:'.navbtn[data-id="roi"]',mod:"roi",tt:"ROI Analyzer",
-    tx:"Powie, czy się spina, <b>zanim</b> zapłacisz za pierwsze API. Najczęściej mówi \u201enie rób tego\u201d."},
-   {k:"#FF7A00",cel:'.navbtn[data-id="audit"]',mod:"audit",tt:"Agent Audytu",
-    tx:"Szuka miejsc, gdzie cieknie. <b>Integracje bez limitów</b> rosną 10× razem z ruchem."},
-   {k:"#FFC53D",cel:'.navbtn[data-id="road"]',mod:"road",tt:"Roadmapa 30/60/90",
-    tx:"Wiesz, co robisz <b>w tym tygodniu</b>, a co za dwa miesiące. Bez tego pomysł zostaje pomysłem."},
-   {k:"#9D4EFF",cel:'.navbtn[data-id="account"]',mod:"account",tt:"Moje projekty",
-    tx:"Wszystko, co zbudujesz, ląduje tutaj. Wracasz i ciągniesz dalej."},
-   {k:"#00E676",cel:"#cpBtn",mod:null,tt:"To wszystko.",
-    tx:"Jestem tutaj cały czas. Możesz mi <b>wkleić zdjęcie albo tekst</b>, a powiem, co da się z tym zrobić."}
-  ];
-  var mzZas,mzDzi,mzObw,mzStrz,mzDym,mzN=0,mzGra=false;
-  function mzBuduj(){
-    if(mzZas)return;
-    mzZas=document.createElement("div");mzZas.id="mzZas";
-    mzDzi=document.createElement("div");mzDzi.id="mzDziura";
-    mzObw=document.createElement("div");mzObw.id="mzObwod";
-    mzZas.appendChild(mzDzi);mzZas.appendChild(mzObw);document.body.appendChild(mzZas);
-    mzStrz=document.createElement("div");mzStrz.id="mzStrz";
-    mzStrz.innerHTML='<svg class="sw" width="46" height="30" viewBox="0 0 46 30"><path d="M2 15h38M28 4l12 11-12 11" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    document.body.appendChild(mzStrz);
-    mzDym=document.createElement("div");mzDym.id="mzDym";document.body.appendChild(mzDym);
-    mzDym.addEventListener("click",function(e){
-      var t=e.target;
-      if(t.classList.contains("dalej")){ mzN<MZ_TRASA.length-1?mzKrok(mzN+1):mzKoniec(true); }
-      else if(t.classList.contains("wstecz")) mzKrok(mzN-1);
-      else if(t.classList.contains("pomin")) mzKoniec(false);
-    });
-    mzZas.addEventListener("click",function(){ /* klik w tlo nic nie robi - zeby nie zamknac przypadkiem */ });
-  }
-  function mzWaski(){return window.innerWidth<=900;}
-  function mzKrok(i){
-    mzBuduj(); mzN=i; mzGra=true;
-    var k=MZ_TRASA[i];
-    document.documentElement.style.setProperty("--mzNow",k.k);
-    mzZas.classList.add("on");
-    if(k.mod && typeof window.go==="function"){ try{ window.go(k.mod); }catch(_e){} }
-    var cel=k.cel?document.querySelector(k.cel):null, r=null;
-    if(cel){ r=cel.getBoundingClientRect(); if(r.height<2||r.width<2){cel=null;r=null;} }
-    if(r){
-      var p=6;
-      mzDzi.style.left=(r.left-p)+"px";mzDzi.style.top=(r.top-p)+"px";
-      mzDzi.style.width=(r.width+p*2)+"px";mzDzi.style.height=(r.height+p*2)+"px";
-      mzObw.style.display="block";
-      mzObw.style.left=(r.left-p)+"px";mzObw.style.top=(r.top-p)+"px";
-      mzObw.style.width=(r.width+p*2)+"px";mzObw.style.height=(r.height+p*2)+"px";
-      mzStrz.style.display="block";
-      if(r.right+70<window.innerWidth){ mzStrz.style.left=(r.right+10)+"px";mzStrz.style.top=(r.top+r.height/2-15)+"px";mzStrz.style.transform="scaleX(-1)"; }
-      else { mzStrz.style.left=(r.left+r.width/2-23)+"px";mzStrz.style.top=(r.bottom+8)+"px";mzStrz.style.transform="rotate(-90deg)"; }
-    } else {
-      mzDzi.style.left="50%";mzDzi.style.top="50%";mzDzi.style.width="0";mzDzi.style.height="0";
-      mzObw.style.display="none";mzStrz.style.display="none";
-    }
-    mzDym.style.display="block";
-    mzDym.innerHTML='<div class="gl">'+MZ_MOZG+'<span class="nm">Mózg</span><span class="kr">'+(i+1)+" / "+MZ_TRASA.length+'</span></div>'
-      +'<div class="tt">'+k.tt+'</div><div class="tx">'+k.tx+'</div>'
-      +'<div class="pas"><i style="width:'+Math.round((i+1)/MZ_TRASA.length*100)+'%"></i></div>'
-      +'<div class="st">'+(i>0?'<button class="wstecz">Wstecz</button>':"")
-      +'<button class="dalej">'+(i===MZ_TRASA.length-1?"Napisz do mnie":(i===0?"Pokaż mi":"Dalej"))+'</button>'
-      +(i<MZ_TRASA.length-1?'<button class="pomin">Pomiń</button>':"")+'</div>';
-    var bw=mzDym.offsetWidth, bh=mzDym.offsetHeight, L, T;
-    if(r){
-      if(!mzWaski() && r.right+bw+80<window.innerWidth){ L=r.right+62; T=r.top+r.height/2-bh/2; }
-      else { L=(window.innerWidth-bw)/2; T=r.bottom+52; if(T+bh>window.innerHeight-14) T=r.top-bh-52; }
-    } else { L=(window.innerWidth-bw)/2; T=(window.innerHeight-bh)/2; }
-    mzDym.style.left=Math.max(12,Math.min(L,window.innerWidth-bw-12))+"px";
-    mzDym.style.top=Math.max(12,Math.min(T,window.innerHeight-bh-12))+"px";
-  }
-  function mzKoniec(doCzatu){
-    mzGra=false;
-    if(mzZas){mzZas.classList.remove("on");mzDym.style.display="none";mzStrz.style.display="none";}
-    try{document.cookie="mzTur=1;path=/;max-age=31536000";}catch(_e){}
-    if(doCzatu){ toggle(true); }
-    else { mzStart(); }
-  }
-  function mzTurBylo(){ try{return document.cookie.indexOf("mzTur=1")>-1;}catch(_e){return false;} }
-  window.addEventListener("resize",function(){ if(mzGra) mzKrok(mzN); });
-  window.mzPrzewodnik=function(){ mzStop(); mzKrok(0); };
-
-  btn.onclick=function(){
-    if(mzGra) return;
-    if(!mzTurBylo()){ mzStop(); mzKrok(0); return; }
-    toggle();
-  };
-  mzStart();
+  /* Mózg V3: stary tour V1 usunięty — przycisk otwiera jeden dymek (przewodnik + czat) */
+  btn.onclick=function(){ toggle(); };
 
   
   ta.addEventListener("input",function(){ta.style.height="auto";ta.style.height=Math.min(ta.scrollHeight,120)+"px";});
@@ -2809,512 +2688,553 @@ html[data-light] .navbtn{color:var(--mut)}
 <script>(function(){var el=document.getElementById('nx-intro');if(!el)return;var kill=function(){if(!el)return;el.classList.add('gone');setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el);el=null;},650);};var show=true;try{var d=new Date().toISOString().slice(0,10);if(localStorage.getItem('nexion.introDay')===d)show=false;else localStorage.setItem('nexion.introDay',d);}catch(e){}if(!show){if(el.parentNode)el.parentNode.removeChild(el);return;}el.style.display='flex';var t=setTimeout(kill,3100);el.addEventListener('click',function(){clearTimeout(t);kill();});})();</script>
 <script>window.nxSetLang=function(l){try{localStorage.setItem("nexion.lang",l)}catch(e){}if(window.go)go("over");};</script>
 <script>(function(){function run(){try{var q=(location.search||"");if(q.indexOf("paid=1")<0)return;if(typeof toast==="function")toast("Dziękujemy! Aktywuję Twój dostęp…","Płatność","ok");var tries=0;function poke(){fetch("https://mdsvcobwuezriexyqqby.supabase.co/functions/v1/nx-stripe-poll",{method:"POST",headers:{"content-type":"application/json"},body:"{}"}).catch(function(){});}function check(){if(typeof nxRefreshPlan!=="function"){setTimeout(check,1500);return;}nxRefreshPlan().then(function(p){if(p&&p!=="free"){if(typeof toast==="function")toast("Dostęp Premium aktywny: "+String(p).toUpperCase()+" \u2713","Płatność","ok");try{history.replaceState(null,"",location.pathname);}catch(e){}if(window.go)go("account");}else if(tries<12){tries++;setTimeout(check,5000);}else{try{history.replaceState(null,"",location.pathname);}catch(e){}if(window.go)go("account");}});}poke();setTimeout(check,2500);}catch(e){}}if(document.readyState==="complete"||document.readyState==="interactive"){setTimeout(run,1200);}else{window.addEventListener("load",function(){setTimeout(run,1200);});}})();</script>
-<!-- NEXION MÓZG V2 GUIDE ENGINE -->
-<style id="nxg-guide-style">
-/* ===== NEXION MÓZG V2 — Guide Engine styles (namespaced #nxg*, no #mz* collision) ===== */
-/* overlay is ALWAYS click-through: dimming is drawn by #nxgHole box-shadow, and the
-   spotlighted target must stay physically clickable (click/input steps). Only the
-   tooltip (#nxgTip) and modal launcher (#nxgLaunch) capture pointer events. */
-#nxgOv{position:fixed;inset:0;z-index:2147483000;pointer-events:none!important;opacity:0;transition:opacity .2s ease;background:transparent}
-#nxgOv.nxgShow{opacity:1}
-#nxgOv.nxgDim0{background:transparent}
-/* spotlight: ciemność wokół elementu robimy ogromnym box-shadow "dziury" */
-#nxgHole{position:fixed;z-index:2147483001;border-radius:14px;pointer-events:none;opacity:0;transition:all .22s cubic-bezier(.4,0,.2,1),opacity .2s;box-shadow:0 0 0 9999px rgba(9,10,22,.72)}
-#nxgHole.nxgShow{opacity:1}
-#nxgRing{position:fixed;z-index:2147483002;border-radius:14px;pointer-events:none;opacity:0;border:2.5px solid #9D4EFF;box-shadow:0 0 0 4px rgba(157,78,255,.28),0 0 22px 4px rgba(157,78,255,.45);transition:all .22s cubic-bezier(.4,0,.2,1),opacity .2s}
-#nxgRing.nxgShow{opacity:1}
-#nxgRing.nxgPulse{animation:nxgPulse 1.6s ease-in-out infinite}
-@keyframes nxgPulse{0%,100%{box-shadow:0 0 0 3px rgba(157,78,255,.30),0 0 18px 3px rgba(157,78,255,.40)}50%{box-shadow:0 0 0 7px rgba(157,78,255,.14),0 0 30px 8px rgba(157,78,255,.55)}}
-/* arrow */
-#nxgArr{position:fixed;z-index:2147483003;width:0;height:0;pointer-events:none;opacity:0;transition:opacity .18s}
-#nxgArr.nxgShow{opacity:1}
-#nxgArr.nxgArr-up{border-left:8px solid transparent;border-right:8px solid transparent;border-bottom:11px solid #9D4EFF}
-#nxgArr.nxgArr-down{border-left:8px solid transparent;border-right:8px solid transparent;border-top:11px solid #9D4EFF}
-#nxgArr.nxgArr-left{border-top:8px solid transparent;border-bottom:8px solid transparent;border-right:11px solid #9D4EFF}
-#nxgArr.nxgArr-right{border-top:8px solid transparent;border-bottom:8px solid transparent;border-left:11px solid #9D4EFF}
-/* tooltip */
-#nxgTip{position:fixed;z-index:2147483646;max-width:340px;background:#14152b;color:#eef;border:1px solid rgba(157,78,255,.55);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.5);opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .18s,transform .18s;font-family:inherit}
-#nxgTip.nxgShow{opacity:1;pointer-events:auto;transform:none}
-#nxgTip.nxgCenter{transform:translate(-50%,-50%)!important}
-.nxgTipIn{padding:16px 16px 14px}
-.nxgStepRow{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.nxgStep{font-size:12px;font-weight:700;letter-spacing:.3px;color:#b98bff;text-transform:uppercase}
-.nxgBar{height:5px;border-radius:5px;background:rgba(157,78,255,.18);margin:8px 0 10px;overflow:hidden}
-.nxgBar>i{display:block;height:100%;background:linear-gradient(90deg,#9D4EFF,#6ea8ff);border-radius:5px;transition:width .25s ease}
-.nxgTitle{font-size:17px;font-weight:800;line-height:1.25;margin:0 0 6px}
-.nxgText{font-size:14.5px;line-height:1.5;color:#d7d9f0}
-.nxgAct{margin-top:10px;font-size:13px;font-weight:700;color:#7fe3a3;background:rgba(127,227,163,.10);border:1px solid rgba(127,227,163,.30);padding:7px 10px;border-radius:10px}
-.nxgWhy{margin-top:8px;background:none;border:none;color:#8fb4ff;font-size:13px;text-decoration:underline;cursor:pointer;padding:2px 0;font-family:inherit}
-.nxgWhyBox{margin-top:8px;font-size:13px;line-height:1.45;color:#cfd6ff;background:rgba(110,168,255,.10);border-left:3px solid #6ea8ff;padding:8px 10px;border-radius:0 10px 10px 0}
-.nxgRecover{margin-top:10px;font-size:13px;color:#ffd27f;background:rgba(255,180,90,.10);border:1px solid rgba(255,180,90,.30);padding:8px 10px;border-radius:10px}
-.nxgBtns{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
-.nxgB{min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid rgba(157,78,255,.5);background:rgba(157,78,255,.08);color:#eef;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}
-.nxgB:hover{background:rgba(157,78,255,.18)}
-.nxgBp{background:linear-gradient(90deg,#9D4EFF,#7c5cff);border-color:transparent;color:#fff}
-.nxgBp:hover{filter:brightness(1.08)}
-.nxgSkip{margin-left:auto;background:none;border:none;color:#9aa0c8;font-size:13px;cursor:pointer;min-height:44px;font-family:inherit}
-.nxgSkip:hover{color:#c9cdf0}
-.nxgX2{background:none;border:none;color:#9aa0c8;font-size:22px;line-height:1;cursor:pointer;padding:0 4px}
-.nxgFlash{outline:3px solid #9D4EFF!important;outline-offset:3px;border-radius:10px;animation:nxgFlash .7s ease 2}
-@keyframes nxgFlash{0%,100%{outline-color:rgba(157,78,255,.9)}50%{outline-color:rgba(157,78,255,.2)}}
-/* launcher */
-#nxgLaunch{position:fixed;inset:0;z-index:2147483647;display:none;align-items:center;justify-content:center;background:rgba(9,10,22,.62);backdrop-filter:blur(3px);padding:18px}
-.nxgCard{width:min(440px,94vw);max-height:88vh;overflow:auto;background:#14152b;border:1px solid rgba(157,78,255,.5);border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.6);padding:22px 20px 18px;position:relative}
-.nxgX{position:absolute;top:12px;right:14px;background:none;border:none;color:#9aa0c8;font-size:26px;line-height:1;cursor:pointer}
-.nxgH{font-size:22px;font-weight:900;color:#fff;margin:2px 0 4px}
-.nxgSub{font-size:14px;color:#b9bce0;margin-bottom:14px}
-.nxgChip{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:56px;padding:12px 14px;margin-top:9px;border-radius:14px;border:1px solid rgba(157,78,255,.35);background:rgba(157,78,255,.06);color:#eef;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;transition:background .15s,transform .1s}
-.nxgChip:hover{background:rgba(157,78,255,.16);transform:translateY(-1px)}
-.nxgIc{font-size:22px;flex:0 0 auto}
-.nxgResumeBox{background:rgba(127,227,163,.10);border:1px solid rgba(127,227,163,.45);border-radius:14px;padding:12px;margin-bottom:10px}
-.nxgResumeT{font-size:14px;font-weight:800;color:#bff3d1;margin-bottom:8px}
-.nxgResumeBtns{display:flex;gap:8px}
-.nxgResume{flex:1;min-height:44px;border-radius:12px;border:0;background:linear-gradient(90deg,#3ddc84,#2bb673);color:#04220f;font-size:13.5px;font-weight:900;cursor:pointer;font-family:inherit}
-.nxgResume2{flex:1;min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#cfd6ff;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit}
-.nxgResume:hover{filter:brightness(1.06)}
-.nxgResume2:hover{background:rgba(255,255,255,.06)}
-.nxgChipAlt{border-style:dashed;opacity:.92}
-/* === KILL legacy brain (stary Mózg V1: dymek co 7 s + overlay starego touru). Jeden Mózg = V2.1. === */
-#mzDym,#mzZas,#mzDziura,#mzObwod,#mzStrz{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
-/* done state */
-#nxgTip.nxgDone{border-color:rgba(127,227,163,.6)}
-#nxgTip.nxgDone .nxgStep{color:#7fe3a3}
-/* prominent single-click CTA inside chat panel */
-#nxgHead{width:100%;display:flex;flex-direction:column;align-items:center;gap:2px;margin:2px 0 8px}
-#nxgEntry{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:12px 14px;border-radius:14px;border:0;background:linear-gradient(90deg,#9D4EFF,#6ea8ff);color:#fff;font-size:15px;font-weight:900;letter-spacing:.2px;cursor:pointer;font-family:inherit;box-shadow:0 8px 22px rgba(157,78,255,.45);animation:nxgCta 2.4s ease-in-out infinite}
-#nxgEntry:hover{filter:brightness(1.08)}
-#nxgEntry:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.nxgEic{font-size:20px}
-.nxgEtx{line-height:1.15;text-align:left}
-#nxgSubCta{font-size:11.5px;line-height:1.35;color:#b9bce0;text-align:center;margin-top:1px}
-#nxgVer{font-size:10.5px;font-weight:800;letter-spacing:.5px;color:#b98bff;opacity:.9;text-transform:uppercase}
-@keyframes nxgCta{0%,100%{box-shadow:0 8px 22px rgba(157,78,255,.40)}50%{box-shadow:0 8px 30px rgba(157,78,255,.70)}}
-/* first-run onboarding nudge (bottom-right, above FAB) */
-#nxgOnboard{position:fixed;right:18px;bottom:calc(360px + env(safe-area-inset-bottom));z-index:9900;width:min(300px,calc(100vw - 36px));background:#14152b;color:#eef;border:1px solid rgba(157,78,255,.6);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.55);padding:16px 16px 14px;opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s;pointer-events:none}
-#nxgOnboard.nxgShow{opacity:1;transform:none;pointer-events:auto}
-.nxgOx{position:absolute;top:8px;right:10px;background:none;border:none;color:#9aa0c8;font-size:22px;line-height:1;cursor:pointer}
-.nxgObTitle{font-size:16px;font-weight:900;margin:0 6px 4px 0}
-.nxgObText{font-size:13.5px;line-height:1.45;color:#d7d9f0}
-.nxgObBtns{display:flex;gap:8px;margin-top:12px}
-#nxgOnboard .nxgBp{flex:1;justify-content:center;text-align:center}
-@media (max-width:560px){#nxgOnboard{right:12px;left:12px;width:auto;bottom:calc(360px + env(safe-area-inset-bottom))}}
-/* mobile */
+<!-- NEXION MÓZG V3 — JEDEN DYMEK -->
+<style id="nxb-style">
+/* ===== NEXION MÓZG V3 — jeden przycisk, jeden dymek, strzałki prowadzą =====
+   Zastępuje: Mózg V1 (mz*), Mózg V2 (nxg*), Przewodnik z nexion-plus (#nxp), okno „Witaj w NEXION”. */
+body #cpPanel.nxb{position:fixed;right:16px;bottom:calc(148px + env(safe-area-inset-bottom));z-index:9600;width:min(392px,calc(100vw - 24px));max-height:min(74vh,660px);display:none;flex-direction:column;align-items:stretch;gap:0;padding:0;background:#121428;border:1px solid rgba(157,78,255,.55);border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.55),0 0 0 4px rgba(157,78,255,.10);pointer-events:auto;overflow:hidden;color:#eef0ff;font-family:inherit}
+body #cpPanel.nxb.on{display:flex;animation:nxbIn .22s ease both}
+@keyframes nxbIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+#nxbHead{display:flex;align-items:center;gap:10px;padding:12px 10px 10px 14px;border-bottom:1px solid rgba(255,255,255,.08);background:linear-gradient(135deg,rgba(157,78,255,.25),rgba(110,168,255,.10));flex:0 0 auto}
+#nxbHead .ic{font-size:26px;line-height:1}
+#nxbHead .nm{font-weight:900;font-size:15px;color:#fff;line-height:1.2}
+#nxbHead .sb{font-size:11.5px;color:#c8cbef;line-height:1.3}
+#nxbEli{margin-left:auto;flex:0 0 auto;min-height:34px;padding:6px 10px;border-radius:999px;border:1px solid rgba(127,227,163,.5);background:transparent;color:#bff3d1;font:800 12px/1 inherit;cursor:pointer;white-space:nowrap}
+#nxbEli[aria-pressed="true"]{background:#7fe3a3;color:#04220f;border-color:#7fe3a3}
+#nxbX{flex:0 0 auto;width:36px;height:36px;border:0;background:none;color:#aab0dd;font-size:24px;line-height:1;cursor:pointer;border-radius:10px}
+#nxbX:hover{background:rgba(255,255,255,.07);color:#fff}
+#nxbBody{flex:1 1 auto;overflow:auto;padding:12px 14px 8px;overscroll-behavior:contain;min-height:120px}
+#nxbBack{display:none;align-items:center;gap:8px;width:100%;min-height:40px;margin:0 0 8px;padding:8px 12px;border-radius:12px;border:1px dashed rgba(157,78,255,.5);background:rgba(157,78,255,.07);color:#d9c6ff;font:800 13px/1.2 inherit;cursor:pointer}
+#cpPanel.nxbChat:not(.nxbHome) #nxbHome{display:none}
+#cpPanel.nxbChat:not(.nxbHome) #nxbBack{display:flex}
+.nxbHi1{font-size:14.5px;line-height:1.45;color:#e3e5ff;margin:0 0 4px}
+.nxbHere{margin:8px 0 4px;padding:10px 12px;border-radius:14px;background:rgba(127,227,163,.08);border:1px solid rgba(127,227,163,.35)}
+.nxbHere .t{font-size:11.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;color:#9ff0bd}
+.nxbHere .n{font-size:15px;font-weight:900;color:#fff;margin:2px 0 3px}
+.nxbHere .d{font-size:13.5px;line-height:1.45;color:#d6f5e1}
+.nxbHere .r{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.nxbSm{min-height:38px;padding:7px 11px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#eef;font:800 12.5px/1.2 inherit;cursor:pointer}
+.nxbSm.g{background:#3ddc84;border-color:#3ddc84;color:#04220f}
+.nxbBig{display:block;width:100%;text-align:left;min-height:58px;padding:12px 14px;border-radius:14px;border:0;margin-top:9px;cursor:pointer;font:900 15px/1.25 inherit;color:#fff;background:linear-gradient(90deg,#9D4EFF,#6ea8ff);box-shadow:0 8px 22px rgba(157,78,255,.38)}
+.nxbBig small{display:block;font-weight:600;font-size:12px;opacity:.92;margin-top:3px}
+.nxbBig.alt{background:linear-gradient(90deg,#ff9f43,#ffcd56);color:#2a1600;box-shadow:0 8px 22px rgba(255,159,67,.30)}
+.nxbBig:hover{filter:brightness(1.07)}
+.nxbLbl{font-size:11.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;color:#a9a3d9;margin:14px 0 2px}
+.nxbChip{display:flex;align-items:center;gap:10px;width:100%;text-align:left;min-height:46px;padding:9px 12px;margin-top:6px;border-radius:12px;border:1px solid rgba(157,78,255,.35);background:rgba(157,78,255,.07);color:#eef;font:700 14px/1.3 inherit;cursor:pointer}
+.nxbChip:hover{background:rgba(157,78,255,.16)}
+.nxbChip .i{font-size:19px;flex:0 0 auto}
+.nxbTerms{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.nxbT{min-height:32px;padding:5px 10px;border-radius:999px;border:1px solid rgba(110,168,255,.45);background:rgba(110,168,255,.08);color:#cfe0ff;font:800 12.5px/1 inherit;cursor:pointer}
+.nxbT[aria-pressed="true"]{background:#6ea8ff;color:#06122b}
+.nxbDef{margin-top:8px;font-size:13.5px;line-height:1.5;color:#dbe6ff;background:rgba(110,168,255,.10);border-left:3px solid #6ea8ff;padding:9px 11px;border-radius:0 10px 10px 0}
+.nxbResume{margin:4px 0 2px;padding:10px 12px;border-radius:14px;background:rgba(255,205,86,.10);border:1px solid rgba(255,205,86,.45)}
+.nxbResume .t{font-size:13.5px;font-weight:800;color:#ffe3a1;margin-bottom:7px}
+.nxbFoot{display:flex;justify-content:space-between;gap:8px;margin:14px 0 2px;font-size:12px;color:#9aa0c8}
+.nxbFoot button{background:none;border:0;color:#b9bce0;text-decoration:underline;font:600 12px inherit;cursor:pointer;padding:4px 0}
+/* czat w tym samym dymku */
+body #cpPanel.nxb #cpMsgs{display:flex;flex-direction:column;align-items:stretch;gap:8px;width:auto;padding:6px 0 2px;overflow:visible;max-height:none}
+body #cpPanel.nxb .cpM{max-width:92%;animation:none}
+body #cpPanel.nxb .cpM.a{align-self:flex-start;border-radius:16px 16px 16px 5px}
+body #cpPanel.nxb .cpM.a::after{display:none}
+body #cpPanel.nxb .cpM.u{align-self:flex-end;border-radius:16px 16px 5px 16px}
+body #cpPanel.nxb .cpM.stary{opacity:1;transform:none;filter:none}
+body #cpPanel.nxb #cpZal{padding:0 12px;flex:0 0 auto}
+body #cpPanel.nxb #cpIn{display:flex;flex:0 0 auto;width:auto;gap:7px;padding:10px 12px 12px;border-top:1px solid rgba(255,255,255,.08);background:#0f1124;align-items:flex-end}
+body #cpPanel.nxb #cpIn:has(#cpPlus) #cpDodaj{display:none}
+body #cpPanel.nxb #cpTa{font-size:16px;min-height:44px}
+body #cpPanel.nxb #cpSend{height:44px}
+/* przycisk-mózg woła przy pierwszej wizycie */
+#cpBtn.nxbCall::before{content:'';position:absolute;inset:-8px;border-radius:50%;border:3px solid #9D4EFF;animation:nxbCall 1.6s ease-out infinite;pointer-events:none}
+@keyframes nxbCall{0%{opacity:.9;transform:scale(.92)}100%{opacity:0;transform:scale(1.35)}}
+/* powitanie przy przycisku (to ten sam mózg, tylko „mówi”) */
+#nxbHi{position:fixed;right:16px;bottom:calc(148px + env(safe-area-inset-bottom));z-index:9601;width:min(300px,calc(100vw - 32px));background:#121428;color:#eef0ff;border:1px solid rgba(157,78,255,.65);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.5);padding:14px 14px 12px;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s;pointer-events:none}
+#nxbHi.on{opacity:1;transform:none;pointer-events:auto}
+#nxbHi::after{content:'';position:absolute;right:26px;bottom:-9px;width:16px;height:16px;background:#121428;border-right:1px solid rgba(157,78,255,.65);border-bottom:1px solid rgba(157,78,255,.65);transform:rotate(45deg)}
+#nxbHi .t{font-size:15.5px;font-weight:900;margin:0 22px 4px 0}
+#nxbHi .d{font-size:13.5px;line-height:1.45;color:#d7d9f0}
+#nxbHi .r{display:flex;gap:7px;margin-top:11px;flex-wrap:wrap}
+#nxbHi .x{position:absolute;top:6px;right:8px;width:32px;height:32px;border:0;background:none;color:#9aa0c8;font-size:22px;cursor:pointer}
+/* ===== silnik prowadzenia: przyciemnienie + reflektor + DUŻA strzałka + dymek kroku ===== */
+#nxbOv{position:fixed;inset:0;z-index:2147483000;pointer-events:none;background:rgba(9,10,22,.62);opacity:0;transition:opacity .2s}
+#nxbOv.on{opacity:1}
+#nxbHole{position:fixed;z-index:2147483001;border-radius:14px;pointer-events:none;opacity:0;transition:all .25s cubic-bezier(.4,0,.2,1),opacity .2s;box-shadow:0 0 0 9999px rgba(9,10,22,.70)}
+#nxbHole.on{opacity:1}
+#nxbRing{position:fixed;z-index:2147483002;border-radius:14px;pointer-events:none;opacity:0;border:3px solid #9D4EFF;transition:all .25s cubic-bezier(.4,0,.2,1),opacity .2s;animation:nxbRing 1.6s ease-in-out infinite}
+#nxbRing.on{opacity:1}
+@keyframes nxbRing{0%,100%{box-shadow:0 0 0 3px rgba(157,78,255,.30),0 0 18px 3px rgba(157,78,255,.45)}50%{box-shadow:0 0 0 8px rgba(157,78,255,.12),0 0 34px 10px rgba(157,78,255,.6)}}
+#nxbArrow{position:fixed;z-index:2147483004;height:34px;transform-origin:0 50%;pointer-events:none;opacity:0;transition:opacity .2s}
+#nxbArrow.on{opacity:1}
+#nxbArrow svg{display:block;width:100%;height:34px;overflow:visible;filter:drop-shadow(0 0 6px rgba(157,78,255,.9)) drop-shadow(0 2px 2px rgba(0,0,0,.5))}
+#nxbArrow .mv{animation:nxbNudge 1.05s ease-in-out infinite}
+@keyframes nxbNudge{0%,100%{transform:translateX(-7px)}50%{transform:translateX(3px)}}
+#nxbTip{position:fixed;z-index:2147483646;width:min(350px,calc(100vw - 20px));background:#14152b;color:#eef;border:1px solid rgba(157,78,255,.6);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .18s;font-family:inherit}
+#nxbTip.on{opacity:1;pointer-events:auto}
+#nxbTip.center{left:50%!important;top:50%!important;transform:translate(-50%,-50%);width:min(440px,calc(100vw - 20px))}
+#nxbTip.done{border-color:rgba(127,227,163,.7)}
+.nxbIn{padding:15px 16px 13px}
+.nxbRow{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.nxbStep{font-size:12px;font-weight:800;letter-spacing:.3px;color:#b98bff;text-transform:uppercase}
+#nxbTip.done .nxbStep{color:#7fe3a3}
+.nxbClose{background:none;border:none;color:#9aa0c8;font-size:24px;line-height:1;cursor:pointer;padding:0 4px;min-height:32px}
+.nxbBar{height:5px;border-radius:5px;background:rgba(157,78,255,.18);margin:8px 0 10px;overflow:hidden}
+.nxbBar>i{display:block;height:100%;background:linear-gradient(90deg,#9D4EFF,#6ea8ff);border-radius:5px;transition:width .25s}
+.nxbTitle{font-size:17px;font-weight:900;line-height:1.25;margin:0 0 6px;color:#fff}
+.nxbText{font-size:14.5px;line-height:1.55;color:#dcdff5}
+.nxbText b{color:#fff}
+.nxbDo{margin-top:10px;font-size:13px;font-weight:800;color:#7fe3a3;background:rgba(127,227,163,.10);border:1px solid rgba(127,227,163,.32);padding:7px 10px;border-radius:10px}
+.nxbWhy{margin-top:8px;background:none;border:none;color:#8fb4ff;font:600 13px inherit;text-decoration:underline;cursor:pointer;padding:2px 0}
+.nxbWhyBox{margin-top:8px;font-size:13px;line-height:1.45;color:#cfd6ff;background:rgba(110,168,255,.10);border-left:3px solid #6ea8ff;padding:8px 10px;border-radius:0 10px 10px 0}
+.nxbTerm{display:inline;padding:0 1px;margin:0;border:0;border-bottom:2px dotted #ffcd56;background:none;color:#ffe08a;font:inherit;font-weight:800;cursor:help}
+.nxbBtns{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:13px}
+.nxbB{min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid rgba(157,78,255,.5);background:rgba(157,78,255,.08);color:#eef;font:800 14px/1 inherit;cursor:pointer}
+.nxbB:hover{background:rgba(157,78,255,.18)}
+.nxbB.p{background:linear-gradient(90deg,#9D4EFF,#7c5cff);border-color:transparent;color:#fff}
+.nxbSkip{margin-left:auto;background:none;border:none;color:#9aa0c8;font:600 13px inherit;cursor:pointer;min-height:44px}
+.nxbFlash{outline:3px solid #ffcd56!important;outline-offset:3px;animation:nxbFlash .6s ease 3}
+@keyframes nxbFlash{0%,100%{outline-color:rgba(255,205,86,.95)}50%{outline-color:rgba(255,205,86,.15)}}
+/* rysunek „API = kelner” */
+.nxbDia{display:flex;align-items:stretch;gap:4px;margin:10px 0 4px}
+.nxbDia .b{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:8px 4px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);font-size:24px;text-align:center}
+.nxbDia .b span{font-size:11.5px;font-weight:800;line-height:1.2;color:#dfe3ff}
+.nxbDia .b.k{border-color:#ffcd56;background:rgba(255,205,86,.10)}
+.nxbDia .a{display:flex;align-items:center;color:#b98bff;font-size:20px;font-weight:900}
+.nxbDiaBack{text-align:center;font-size:12px;font-weight:800;color:#ffe08a;margin-top:2px}
 @media (max-width:560px){
-  #nxgTip{max-width:calc(100vw - 20px)}
-  .nxgTitle{font-size:16px}
-  .nxgCard{padding:18px 16px 14px}
-  .nxgH{font-size:20px}
-  .nxgChip{font-size:14.5px}
+  body #cpPanel.nxb{right:12px;left:12px;width:auto;bottom:calc(144px + env(safe-area-inset-bottom));max-height:calc(100vh - 170px)}
+  #nxbHi{right:12px}
+  .nxbTitle{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){
-  #nxgHole,#nxgRing,#nxgTip,#nxgArr,.nxgBar>i{transition:none!important}
-  #nxgRing.nxgPulse{animation:none!important}
-  .nxgFlash{animation:none!important}
+  #nxbArrow .mv,#nxbRing,#cpBtn.nxbCall::before,.nxbFlash{animation:none!important}
+  #nxbHole,#nxbRing,#nxbTip,#nxbArrow,body #cpPanel.nxb.on{transition:none!important;animation:none!important}
 }
-
 </style>
-<script id="nxg-guide-script">
+<script id="nxb-script">
 /* ============================================================================
-   NEXION "MÓZG" V2 — Interaktywny przewodnik krok-po-kroku (Guide Engine)
-   Additive, self-contained, fully guarded. Rozszerza istniejący Mózg (nie duplikuje czatu).
-   - "Co chcesz zrobić?" launcher (intent → flow)
-   - 5 flows: what_is / find_api / automate / build / help
-   - one-step engine: overlay + spotlight + arrow + tooltip + step counter
-   - Pokaż mi / Dalej / Wstecz / Pomiń / Dlaczego, recovery, session progress, telemetry, a11y
-   Namespace: NXG (własne ID, brak kolizji z istniejącym #mz*).
-   ==========================================================================*/
+   NEXION MÓZG V3 — jeden mądry dymek
+   - jeden przycisk (#cpBtn) = jeden dymek: przewodnik + „gdzie jestem” + słowniczek + czat
+   - prowadzenie krok po kroku: przyciemnienie, reflektor na elemencie, DUŻA strzałka od dymka do celu
+   - tryb „Mów prościej” (jak dziecku)
+   - zapamiętuje postęp; wszystko lokalnie (localStorage), zero dodatkowych zapytań sieciowych
+   ========================================================================== */
 (function(){
   "use strict";
-  if (window.NXG && window.NXG.__v) return;            // idempotent
-  var LS_KEY="nexion.guide.progress.v1", TELE_KEY="nexion.guide.tele.v1";
-  var go = function(id){ try{ if(typeof window.go==="function") window.go(id); }catch(_){} };
-  var $ = function(s){ try{ return document.querySelector(s); }catch(_){ return null; } };
+  if (window.NXB) return;
+  var K={prog:"nexion.brain.prog.v3", eli:"nexion.brain.eli5", hi:"nexion.brain.hi.v3", done:"nexion.brain.done.v3", log:"nexion.brain.log.v3"};
+  function ls(k,v){ try{ if(v===undefined) return localStorage.getItem(k); if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,v); }catch(_){ return null; } }
+  function $(s,r){ try{ return (r||document).querySelector(s); }catch(_){ return null; } }
+  function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
+  function goMod(id){ try{ if(typeof window.go==="function") window.go(id); }catch(_){} }
+  function narrow(){ return innerWidth<=900; }
+  function vis(el){ try{ var r=el.getBoundingClientRect(), cs=getComputedStyle(el); return r.width>2&&r.height>2&&r.right>4&&r.left<innerWidth-4&&cs.display!=="none"&&cs.visibility!=="hidden"&&parseFloat(cs.opacity||"1")>0.05; }catch(_){ return false; } }
+  function log(ev,x){ try{ var b=JSON.parse(ls(K.log)||"[]"); var r={ev:ev,t:Date.now()}; if(x) for(var k in x) r[k]=x[k]; b.push(r); if(b.length>150) b=b.slice(-150); ls(K.log,JSON.stringify(b)); }catch(_){} }
+  var eli = ls(K.eli)==="1";
 
-  /* ---- telemetry (client-side buffer; optional beacon, no-op if brak endpointu) ---- */
-  function tele(ev, extra){
-    try{
-      var sid = (localStorage.getItem("nexion.sid")||"anon");
-      var rec = {ev:ev, t:Date.now(), sid:sid, flow:(NXG.s.flow||null), step:(NXG.s.i!=null?NXG.s.i:null)};
-      if(extra) for(var k in extra) rec[k]=extra[k];
-      var buf=[]; try{ buf=JSON.parse(localStorage.getItem(TELE_KEY)||"[]"); }catch(_){}
-      buf.push(rec); if(buf.length>200) buf=buf.slice(-200);
-      localStorage.setItem(TELE_KEY, JSON.stringify(buf));
-      if(navigator.sendBeacon){ try{ navigator.sendBeacon(
-        "https://mdsvcobwuezriexyqqby.supabase.co/functions/v1/nx-smartlink?guide=1&ev="+encodeURIComponent(ev)
-      ); }catch(_){}}
-    }catch(_){}
-  }
+  /* ------------------------------ SŁOWNICZEK ------------------------------ */
+  var SL = {
+    "api":"API to kelner między programami. Ty mówisz, czego chcesz, on idzie do „kuchni” cudzej usługi i przynosi wynik. Nie musisz wiedzieć, jak kuchnia działa.",
+    "klucz api":"Klucz API (token) to Twoja karta stałego klienta u kelnera. Kto ją ma, zamawia na Twój rachunek — dlatego nikomu jej nie pokazujesz.",
+    "token":"Token albo klucz API to Twoje hasło do usługi. Kto go ma, płaci Twoją kartą. Nigdy nie wklejaj go publicznie.",
+    "endpoint":"Endpoint to jedno konkretne „okienko” w API — jedno pytanie, na które umie odpowiedzieć, np. „daj dane firmy po NIP”.",
+    "limit":"Limit to ile razy na minutę albo dobę wolno zapytać API. Przekroczysz — przestaje odpowiadać, aż minie czas.",
+    "limity":"Limit to ile razy na minutę albo dobę wolno zapytać API. Przekroczysz — przestaje odpowiadać, aż minie czas.",
+    "webhook":"Webhook działa odwrotnie niż API: to usługa sama „dzwoni” do Ciebie, gdy coś się stanie. Nie musisz co minutę pytać „czy już?”.",
+    "n8n":"n8n to program, który łączy aplikacje bez pisania kodu — układasz klocki, a on sam woła API w dobrej kolejności.",
+    "workflow":"Workflow to przepis: co ma się stać, po czym i co zrobić, gdy coś się zepsuje. n8n wykonuje go za Ciebie, 24 h na dobę.",
+    "sql":"SQL to język rozmowy z bazą danych, np. „daj mi wszystkich klientów z Gdańska z ostatniego miesiąca”.",
+    "edge function":"Edge Function to mały program w chmurze, który odpala się na zawołanie — np. przyjmuje płatność albo wysyła maila.",
+    "saas":"SaaS to program w abonamencie przez przeglądarkę. Klient nic nie instaluje, płaci co miesiąc.",
+    "mrr":"MRR to miesięczny powtarzalny przychód — suma wszystkich abonamentów. Najważniejsza liczba w SaaS.",
+    "roi":"ROI to zwrot z inwestycji: ile złotych wraca za każdą wydaną. ROI 300% = wydałeś 1000 zł, wróciło 3000 zł.",
+    "churn":"Churn to odsetek klientów, którzy odchodzą w miesiącu. 5% churnu = co 20 miesięcy tracisz komplet.",
+    "marża":"Marża to ile z ceny zostaje po odjęciu kosztów.",
+    "per-token":"Rozliczenie per-token: płacisz za ilość przetworzonego tekstu. Typowe dla AI — dłuższe pytania kosztują więcej.",
+    "per-request":"Rozliczenie per-request: płacisz za każde zapytanie, bez względu na to, ile danych wróci."
+  };
+  var TERMS_HOME=["API","Klucz API","Endpoint","Webhook","Limit","n8n","Workflow","SQL","Edge Function","SaaS","MRR","ROI"];
+  function terms(s){ return String(s).replace(/\{([^}]+)\}/g,function(_,w){ var k=w.toLowerCase(); return SL[k]?'<button type="button" class="nxbTerm" data-t="'+esc(k)+'">'+esc(w)+'</button>':esc(w); }); }
 
-  /* ------------------------------- FLOWS ------------------------------------
-     Każdy krok: {mod?, sel, title, text, why?, act?} — act: 'click'|'input'|'info'
-     sel: preferuj [data-nexion-guide], fallback do stabilnych selektorów z inventory. */
+  /* ------------------------ SEKCJE APLIKACJI (mapa) ----------------------- */
+  var MOD = {
+    over:{n:"Overview — tablica startowa", sel:'#mod-over .btn.gold', co:"Jedno miejsce ze stanem wszystkiego: ile {API} w katalogu, gdzie są największe okazje, ile możesz zarobić.", zrob:"Ustaw branżę i budżet, potem kliknij „Sprawdź potencjał (AI)”.", dalej:"rank"},
+    account:{n:"Moje projekty", sel:'#nxLgEmail', co:"Twoje zapisane projekty — wybrane {API}, koszty, schemat wdrożenia.", zrob:"Wpisz e-mail, dostaniesz kod logowania. Od tej chwili projekty zapisują się na koncie.", dalej:"library"},
+    aiarch:{n:"AI Architekt", sel:'#nxAaGoal', co:"Opisujesz cel jednym zdaniem — dostajesz schemat systemu: jakie {API}, jak połączone, co po czym.", zrob:"Wpisz cel, np. „monitoring cen konkurencji”, i kliknij „GENERUJ DIAGRAM”.", dalej:"builder"},
+    roi:{n:"ROI Analyzer", sel:'#mod-roi input', co:"Liczy, czy wdrożenie się opłaca: koszty, {MRR}, zwrot i kiedy wychodzisz na zero.", zrob:"Wpisz SWOJE liczby, nie domyślne. Jedna szczera liczba jest warta więcej niż trzy optymistyczne.", dalej:"money"},
+    audit:{n:"Agent Audytu", sel:'#nxAuGoal', co:"Sprawdza proces, który już masz: brak obsługi błędów, przekraczane {limit}, koszty, które rosną z ruchem.", zrob:"Wpisz proces (np. „cold mailing”) i kliknij „URUCHOM AUDYT”.", dalej:"arch"},
+    library:{n:"Biblioteka projektów", sel:'#nxLibQ', co:"Gotowe wzory projektów: CRM, rezerwacje, chatbot, monitoring cen…", zrob:"Znajdź wzór najbliższy Twojemu pomysłowi i otwórz go. Nie musi pasować w 100%.", dalej:"market"},
+    market:{n:"Marketplace", sel:'#nxMkQ', co:"Gotowe produkty do sprzedania dalej: {workflow} {n8n}, Edge Functions, agenci AI, dashboardy.", zrob:"Przejrzyj kategorie i zaznacz to, co umiesz dowieźć w miesiąc.", dalej:"money"},
+    builder:{n:"AI Business Builder", sel:'#nxBbGoal', co:"Serce aplikacji: z jednego zdania robi cały plan biznesu — 13 rozdziałów, a na końcu gotowe pliki: {workflow} {n8n}, baza {SQL} i {Edge Function}.", zrob:"Wpisz pomysł i kliknij „ZBUDUJ BIZNES”.", dalej:"roi"},
+    rank:{n:"Ranking API", sel:'#tbody tr', co:"136 {API} w jednej tabeli: cena, darmowy plan, czy działa z {n8n}, webhooki, ocena. Najlepsze na górze.", zrob:"Wybierz kategorię w filtrze i zobacz trzy pierwsze pozycje.", dalej:"deep"},
+    deep:{n:"TOP 30", sel:'#mod-deep details.dcard summary', co:"30 najważniejszych {API} rozebranych na części: koszt, {limity}, ryzyka, czas wdrożenia.", zrob:"Kliknij nazwę, żeby rozwinąć. Najpierw czytaj ryzyka — to ta część, którą wszyscy pomijają.", dalej:"combos"},
+    combos:{n:"Kombinacje API", sel:'#mod-combos .combo', co:"Sprawdzone zestawy kilku {API}, które razem tworzą produkt — z architekturą i pomysłem na przychód.", zrob:"Znajdź zestaw z tym {API}, które Cię interesuje, i zobacz, co się do niego klei.", dalej:"arch"},
+    arch:{n:"Architektura", sel:'#mod-arch .node', co:"Rysunek: skąd wpadają dane, gdzie są przetwarzane, kto dostaje wynik. Ten schemat wręczasz wykonawcy.", zrob:"Sprawdź, czy każdy krok ma plan na awarię.", dalej:"reco"},
+    reco:{n:"Rekomendacje", sel:'#mod-reco .panel', co:"Gotowe listy TOP 10: najszybsze do wdrożenia, najlepsze do {n8n}, najmniej konkurencyjne, najbardziej ryzykowne.", zrob:"Weź pierwszą pozycję z listy „Najszybsze do wdrożenia”. Tylko pierwszą.", dalej:"road"},
+    money:{n:"Monetyzacja", sel:'#mod-money input', co:"Liczy lejek sprzedaży i przychód: abonament, opłata za użycie, {MRR}, {churn}.", zrob:"Zmień liczby na swoje i zobacz, przy ilu klientach wychodzisz na swoje.", dalej:"stripe"},
+    stripe:{n:"Ceny usług", sel:'#mod-stripe .btn.gold', co:"Plany NEXION i płatność.", zrob:"Professional odblokowuje pełne 136 {API}, Score i Roadmapę.", dalej:"set"},
+    road:{n:"Roadmapa 30/60/90", sel:'#rmGen', msel:'#mod-road .panel', co:"Plan wdrożenia na 30, 60 i 90 dni — co w tym tygodniu, co za miesiąc.", zrob:"Wybierz cel i budżet, kliknij „Wygeneruj”.", dalej:"account"},
+    set:{n:"Ustawienia", sel:'#setHook', co:"Wygląd, webhook do leadów, eksport danych.", zrob:"Nic tu nie jest pilne — wejdziesz, gdy coś zacznie przeszkadzać.", dalej:null}
+  };
+
+  /* -------------------------------- TRASY --------------------------------- */
+  var NAVFB = {fb:'#hamb', fbTitle:"Menu jest pod ☰", fbText:"Na telefonie menu chowa się pod ikoną ☰ w rogu ekranu. Tam są wszystkie sekcje i wyszukiwarka."};
+  function nav(o){ for(var k in NAVFB) if(!(k in o)) o[k]=NAVFB[k]; o.place=o.place||"right"; return o; }
   var FLOWS = {
-    what_is: { title:"Co to jest NEXION?", steps:[
-      {mod:"over",  sel:'.navbtn[data-id="over"]',   title:"To jest NEXION", act:"info",
-        text:"NEXION pomaga znaleźć gotowe narzędzia i połączenia z usługami (tzw. API) i złożyć z nich rozwiązanie dla Twojej firmy. Pokażę Ci to w kilka kroków.",
-        why:"Żebyś wiedział, do czego służy aplikacja, zanim zaczniesz."},
-      {sel:'#gsearch', title:"Tutaj wpisujesz, czego szukasz", act:"info",
-        text:"W tym polu opisujesz swój problem lub wpisujesz, czego potrzebujesz — np. „wysyłka SMS”.",
-        why:"To najszybszy sposób, żeby NEXION znalazł dla Ciebie właściwe narzędzie.",
-        fb:'#hamb', fbTitle:"Menu aplikacji", fbAct:"info",
-        fbText:"Na telefonie kliknij ☰ — tam jest wyszukiwarka i wszystkie sekcje NEXION.",
-        fbWhy:"Na małym ekranie opcje chowają się w menu ☰."},
-      {mod:"builder", sel:'.navbtn[data-id="builder"]', title:"Tu budujesz automatyzację", act:"info",
-        text:"AI Business Builder zamienia opis Twojej firmy w gotowy plan automatyzacji.",
-        why:"Bo większość osób chce efekt, a nie pojedyncze API."},
-      {mod:"rank", sel:'.navbtn[data-id="rank"]', title:"Tu są gotowe narzędzia", act:"info",
-        text:"Ranking API to lista sprawdzonych narzędzi. NEXION podpowiada, które pasują do Ciebie.",
-        why:"Żebyś nie musiał sam przeszukiwać internetu."},
-      {mod:"account", sel:'.navbtn[data-id="account"]', title:"Tu masz swoje projekty", act:"info",
-        text:"„Moje projekty” to miejsce, gdzie zapisujesz i wracasz do tego, co stworzyłeś.",
-        why:"Żeby nic Ci nie zginęło i żebyś mógł kontynuować później."}
+    all:{t:"Cała aplikacja", steps:[
+      {center:1, title:"Cześć! Jestem Mózg NEXION 🧠",
+        text:"Pokażę Ci całą aplikację krok po kroku. <b>Fioletowa strzałka</b> zawsze pokazuje, gdzie patrzeć albo kliknąć. Możesz przerwać w każdej chwili — zapamiętam, gdzie skończyliśmy.",
+        kid:"Pokażę Ci wszystko palcem. Patrz tam, gdzie celuje <b>fioletowa strzałka</b>, i klikaj „Dalej”. Nic nie zepsujesz."},
+      nav({sel:'#side', title:"To jest menu", text:"17 sekcji NEXION. Nie musisz znać wszystkich — pokażę te, które robią robotę.", kid:"To jest spis wszystkich pokoi w aplikacji. Klikasz nazwę — przechodzisz do pokoju."}),
+      nav({sel:'#gsearch', place:"below", skipNarrow:1, title:"Wyszukiwarka", text:"Wpisz, czego szukasz — np. „SMS”, „faktury”, „przetargi” — a NEXION znajdzie pasujące {API}.", kid:"Tu wpisujesz zwykłymi słowami, czego potrzebujesz. Jak w Google."}),
+      {mod:"over", sel:MOD.over.sel, title:"Overview — ile możesz zarobić", text:"Tablica startowa. Ustaw branżę i budżet, a ten przycisk policzy potencjał przychodu.", kid:"Tu klikasz, a NEXION liczy, ile da się zarobić w Twojej branży."},
+      {mod:"rank", sel:'#tbody tr', title:"Ranking API — 136 narzędzi", text:"Każdy wiersz to jedno {API}: cena, darmowy plan, czy działa z {n8n}, ocena. Najlepsze są na górze.", kid:"To menu restauracji: każdy wiersz to inny „kelner”, który załatwia jedną rzecz — płatności, mapy, AI…"},
+      {mod:"rank", sel:'#fCat', m:{sel:'#mcta', title:"Filtry są na dole ekranu", text:"Na telefonie wyszukiwanie, kategorie i filtry otwierasz przyciskiem „Filtry” na dole ekranu.", kid:"Na telefonie filtry są pod przyciskiem „Filtry” na dole."}, title:"Filtr działów", text:"Wybierz kategorię — np. płatności albo dane firm — a lista się zawęzi.", kid:"Wybierasz dział, jak w sklepie: tylko owoce, tylko napoje."},
+      {mod:"deep", sel:MOD.deep.sel, act:"click", title:"TOP 30 — rozebrane na części", text:"Kliknij nazwę, żeby rozwinąć: koszt, {limity}, ryzyka, czas wdrożenia. Ranking mówi „które”, TOP 30 mówi „na co uważać”.", kid:"Kliknij nazwę — zobaczysz, ile kosztuje i gdzie są pułapki."},
+      {mod:"combos", sel:MOD.combos.sel, title:"Kombinacje — pieniądze są w parach", text:"Gotowe zestawy kilku {API}, które razem dają produkt do sprzedania — z architekturą i pomysłem na przychód.", kid:"Jedno API to jedno danie. Kilka razem to cały obiad, za który ktoś zapłaci."},
+      {mod:"aiarch", sel:'#nxAaGoal', act:"input", title:"AI Architekt", text:"Wpisz cel jednym zdaniem, np. „monitoring cen konkurencji”, i kliknij „GENERUJ DIAGRAM”. Dostaniesz schemat: które {API}, jak połączone, co po czym.", kid:"Mówisz, co chcesz zbudować — dostajesz rysunek, jak to poskładać."},
+      {mod:"builder", sel:'#nxBbGoal', act:"input", title:"AI Business Builder — serce", text:"Wpisz pomysł na biznes i kliknij „ZBUDUJ BIZNES”. Dostaniesz 13 rozdziałów, a na końcu gotowe pliki: {workflow} {n8n}, bazę {SQL} i {Edge Function}.", kid:"Wpisujesz pomysł — NEXION układa cały plan i daje gotowe pliki do uruchomienia."},
+      {mod:"arch", sel:MOD.arch.sel, title:"Architektura", text:"Schemat, co po czym się dzieje: skąd wpadają dane, gdzie trafiają, kto dostaje wynik. Ten rysunek dajesz wykonawcy.", kid:"To mapa: którędy płyną dane, od początku do końca."},
+      {mod:"roi", sel:MOD.roi.sel, title:"ROI Analyzer — czy to się opłaca", text:"Wpisz swoje liczby: budżet, cenę, liczbę klientów. Zobaczysz {MRR}, zwrot i kiedy wyjdziesz na zero.", kid:"Kalkulator: wpisujesz liczby i widzisz, czy zarobisz, czy stracisz."},
+      {mod:"audit", sel:'#nxAuGoal', title:"Agent Audytu", text:"Wpisz proces, który już masz (np. „cold mailing”). Agent pokaże, gdzie cieknie: brak {limit}, brak obsługi błędów, rosnące koszty.", kid:"Lekarz dla Twoich automatyzacji — pokaże, co boli."},
+      {mod:"road", sel:'#rmGen', m:{sel:'#mod-road .panel', text:"Tu masz gotowy plan: co robisz w dniach 0–30, 31–60 i 61–90. Cel i budżet zmienisz na komputerze.", kid:"Tu jest plan: co robisz po kolei przez 3 miesiące."}, title:"Roadmapa 30/60/90", text:"Wybierz cel i budżet, kliknij „Wygeneruj” — dostaniesz plan: co w tym tygodniu, co za miesiąc, co za kwartał.", kid:"Plan dnia, tylko na 3 miesiące: co robisz po kolei."},
+      {mod:"library", sel:'#nxLibQ', title:"Biblioteka i Marketplace", text:"Gotowe wzory projektów (CRM, rezerwacje, chatbot…). Weź najbliższy i podmień szczegóły. W Marketplace są produkty do sprzedania dalej.", kid:"Gotowe przepisy — nie musisz wymyślać od zera."},
+      {mod:"account", sel:'#nxLgEmail', title:"Moje projekty", text:"Wpisz e-mail, dostaniesz kod — od tej chwili projekty zapisują się na Twoim koncie.", kid:"Tu jest Twoja szuflada. Wszystko, co zrobisz, czeka tu na Ciebie."},
+      {mod:"stripe", sel:MOD.stripe.sel, title:"Plany", text:"Tu wybierasz plan. Professional odblokowuje pełne 136 {API}, Score i Roadmapę.", kid:"Tu kupujesz pełną wersję."},
+      {sel:'#cpBtn', place:"above", title:"A ja jestem tu cały czas", text:"Kliknij mnie, kiedy czegoś nie rozumiesz. Pisz własnymi słowami albo wklej zdjęcie ekranu — odpowiem prosto.", kid:"Kliknij mnie i zapytaj o cokolwiek. Odpowiem jak koledze."}
     ]},
-    find_api: { title:"Znajdź narzędzie / API", steps:[
-      {sel:'#gsearch', title:"Wpisz, czego potrzebujesz", act:"input",
-        text:"Kliknij to pole i wpisz np. „SMS”, „płatności” albo „e-mail”. Potem naciśnij Enter.",
-        why:"NEXION dopasuje narzędzia do Twoich słów.",
-        fb:'#hamb', fbTitle:"Otwórz menu", fbAct:"info",
-        fbText:"Na telefonie kliknij ikonę ☰ w rogu — tam znajdziesz wyszukiwarkę i wszystkie sekcje.",
-        fbWhy:"Na małym ekranie wyszukiwarka chowa się w menu ☰."},
-      {mod:"rank", sel:'.navbtn[data-id="rank"]', title:"Zobacz dopasowane narzędzia", act:"click",
-        text:"Kliknij „Ranking API”. Zobaczysz listę narzędzi z oceną dopasowania.",
-        why:"Tu porównasz opcje w jednym miejscu."},
-      {mod:"deep", sel:'.navbtn[data-id="deep"]', title:"Najlepsze propozycje", act:"info",
-        text:"„TOP 30” to skrót do najczęściej wybieranych, sprawdzonych narzędzi.",
-        why:"Żeby szybciej podjąć decyzję."}
+    api:{t:"API jak dla dziecka", steps:[
+      {center:1, title:"API = kelner w restauracji",
+        html:'<div class="nxbDia"><div class="b">🧑‍💻<span>Ty / Twoja aplikacja</span></div><div class="a">➜</div><div class="b k">🤵<span>API = kelner</span></div><div class="a">➜</div><div class="b">🍳<span>Kuchnia = usługa (AI, płatności, mapy)</span></div></div><div class="nxbDiaBack">⟵ kelner wraca z daniem = dane, wynik ⟵</div>',
+        text:"Ty siedzisz przy stoliku. Kuchnia to cudza usługa — bank, mapy, sztuczna inteligencja. {API} to kelner: zanosi zamówienie i przynosi danie. Nie musisz wiedzieć, jak działa kuchnia.",
+        kid:"Chcesz pizzę, ale nie umiesz jej upiec. Mówisz kelnerowi — on przynosi. {API} to taki kelner dla programów."},
+      {center:1, title:"Klucz API = karta stałego klienta",
+        text:"Żeby kelner Cię obsłużył, pokazujesz kartę — to {klucz API}. Kto ma Twoją kartę, zamawia na Twój rachunek. Dlatego klucz trzymasz w sejfie, nie na stronie.",
+        kid:"Klucz to Twoja karta. Kto ją ukradnie, zamówi na Twój koszt. Nie pokazuj jej nikomu."},
+      {center:1, title:"Dlaczego to daje przewagę?",
+        text:"Zamiast budować kuchnię od zera (miesiące i miliony), zamawiasz gotowe dania: płatności, AI, mapy, dane firm z KRS. Składasz z nich własny produkt w kilka dni i sprzedajesz go w abonamencie ({SaaS}). <b>NEXION mówi Ci, których kelnerów wziąć i jak ich połączyć.</b>",
+        kid:"Nie musisz budować restauracji. Bierzesz najlepszych kelnerów z miasta i otwierasz swój lokal w tydzień. NEXION mówi, których wziąć."},
+      {mod:"rank", sel:'#tbody tr', title:"To jest menu: 136 kelnerów", text:"Każdy wiersz to jedno {API}. Widzisz cenę, czy jest darmowy plan i czy łatwo podłączyć do {n8n}. Najlepsze są na górze.", kid:"Każdy wiersz to inny kelner. Na górze — najlepsi."},
+      {mod:"deep", sel:MOD.deep.sel, act:"click", title:"Zajrzyj do kuchni", text:"Kliknij nazwę — zobaczysz, ile kosztuje, jakie ma {limity} i na co uważać.", kid:"Kliknij nazwę — zobaczysz cenę i pułapki."},
+      {mod:"combos", sel:MOD.combos.sel, title:"Zestaw obiadowy = produkt", text:"Jedno {API} to jedno danie. Kilka razem to pełny obiad, czyli produkt, za który ktoś zapłaci. Tu są gotowe zestawy z pomysłem na przychód.", kid:"Kilka kelnerów razem = cały obiad = coś, co sprzedasz."},
+      {mod:"builder", sel:'#nxBbGoal', act:"input", title:"Robot zrobi to za Ciebie", text:"Wpisz pomysł i kliknij „ZBUDUJ BIZNES”. NEXION wybierze {API} i da gotowe pliki: {workflow} dla {n8n} (robot, który sam woła kelnerów), bazę {SQL} i {Edge Function}.", kid:"Wpisz pomysł. NEXION sam dobierze kelnerów i da robota, który będzie ich wołał za Ciebie."},
+      {sel:'#cpBtn', place:"above", title:"Coś niejasne?", text:"Kliknij mnie i zapytaj po swojemu, np. „jakie API do faktur?”. Odpowiem prosto.", kid:"Kliknij mnie i pytaj, o co chcesz."}
     ]},
-    automate: { title:"Zautomatyzuj firmę", steps:[
-      {mod:"builder", sel:'.navbtn[data-id="builder"]', title:"Otwórz Business Builder", act:"click",
-        text:"Kliknij „AI Business Builder”. Tu opiszesz swoją firmę.",
-        why:"To narzędzie ułoży plan automatyzacji za Ciebie."},
-      {mod:"builder", sel:'#mod-builder', title:"Opisz swoją firmę", act:"info",
-        text:"Wpisz krótko, czym się zajmujesz. Przykład: „Prowadzę salon kosmetyczny w Gdańsku i chcę automatycznie potwierdzać wizyty”.",
-        why:"Im konkretniej, tym lepszy plan dostaniesz."},
-      {mod:"roi", sel:'.navbtn[data-id="roi"]', title:"Sprawdź opłacalność", act:"info",
-        text:"W „ROI Analyzer” zobaczysz, ile czasu i pieniędzy może zaoszczędzić automatyzacja.",
-        why:"Żebyś wiedział, czy to się opłaca, zanim wdrożysz."}
+    find:{t:"Znajdź narzędzie / API", steps:[
+      nav({sel:'#gsearch', place:"below", act:"input", title:"Wpisz, czego potrzebujesz", text:"Kliknij pole i wpisz np. „SMS”, „płatności” albo „faktury”. Naciśnij Enter.", kid:"Napisz, czego szukasz, i naciśnij Enter."}),
+      {mod:"rank", sel:'#q', m:{sel:'#mcta', title:"Filtry są na dole ekranu", text:"Na telefonie wyszukiwanie, kategorie i filtry otwierasz przyciskiem „Filtry” na dole ekranu.", kid:"Na telefonie filtry są pod przyciskiem „Filtry” na dole."}, title:"Albo szukaj w Rankingu", text:"Tu szukasz po nazwie albo zastosowaniu — lista filtruje się na żywo.", kid:"Wpisz słowo — lista sama się skróci."},
+      {mod:"rank", sel:'#fCat', skipNarrow:1, title:"Wybierz dział", text:"Kategoria zawęża listę do jednego tematu.", kid:"Wybierz dział."},
+      {mod:"rank", sel:'#tbody tr', title:"Najlepsze są na górze", text:"Patrz na cenę, darmowy plan i kolumnę {n8n} — im wyżej, tym lepsza ocena.", kid:"Bierz z góry listy."},
+      {mod:"deep", sel:MOD.deep.sel, act:"click", title:"Sprawdź haczyki", text:"W TOP 30 rozwiniesz pozycję i zobaczysz {limity}, koszty i ryzyka.", kid:"Kliknij i zobacz pułapki."},
+      {mod:"combos", sel:MOD.combos.sel, title:"Z czym to połączyć", text:"Zobacz zestawy, w których to {API} występuje — tak powstaje produkt.", kid:"Zobacz, z czym to połączyć."}
     ]},
-    build: { title:"Stwórz rozwiązanie", steps:[
-      {mod:"aiarch", sel:'.navbtn[data-id="aiarch"]', title:"Otwórz AI Architekt", act:"click",
-        text:"Kliknij „AI Architekt”. Pomoże zaprojektować rozwiązanie z kilku narzędzi.",
-        why:"Bo rozwiązania zwykle łączą 2–3 usługi."},
-      {mod:"builder", sel:'.navbtn[data-id="builder"]', title:"Albo zbuduj z gotowca", act:"info",
-        text:"Jeśli wolisz szybciej — „AI Business Builder” złoży rozwiązanie na podstawie opisu firmy.",
-        why:"Dwie drogi do tego samego celu — wybierz łatwiejszą dla siebie."},
-      {mod:"account", sel:'.navbtn[data-id="account"]', title:"Zapisz projekt", act:"info",
-        text:"Gotowe rozwiązanie zapiszesz w „Moje projekty” i wrócisz do niego później.",
-        why:"Żeby móc kontynuować i wdrożyć je krok po kroku."}
+    automate:{t:"Zautomatyzuj firmę", steps:[
+      {mod:"builder", sel:'#nxBbGoal', act:"input", title:"Opisz firmę jednym zdaniem", text:"Np. „salon kosmetyczny w Gdańsku — chcę automatycznie potwierdzać wizyty”. Im konkretniej, tym lepszy plan.", kid:"Napisz, czym się zajmujesz i co Cię męczy."},
+      {mod:"builder", sel:'#nxBbGen', act:"click", title:"Kliknij ZBUDUJ BIZNES", text:"NEXION ułoży plan automatyzacji i na końcu da pliki: {workflow} {n8n}, bazę {SQL}, {Edge Function}.", kid:"Kliknij — NEXION zrobi plan."},
+      {mod:"roi", sel:MOD.roi.sel, title:"Sprawdź, czy się opłaca", text:"Wpisz swoje liczby — zobaczysz zwrot i oszczędność.", kid:"Policz, ile zaoszczędzisz."},
+      {mod:"road", sel:'#rmGen', m:{sel:'#mod-road .panel', text:"Tu masz gotowy plan: co robisz w dniach 0–30, 31–60 i 61–90. Cel i budżet zmienisz na komputerze.", kid:"Tu jest plan: co robisz po kolei przez 3 miesiące."}, title:"Plan wdrożenia", text:"Roadmapa rozpisze kroki na 30/60/90 dni.", kid:"Plan krok po kroku."},
+      {mod:"account", sel:'#nxLgEmail', title:"Zapisz projekt", text:"Zaloguj się e-mailem, żeby nic nie zginęło.", kid:"Zapisz, żeby nie zginęło."}
     ]},
-    help: { title:"Nie wiem, co zrobić", steps:[
-      {mod:"over", sel:'.navbtn[data-id="over"]', title:"Zacznijmy od początku", act:"info",
-        text:"Nic nie szkodzi — poprowadzę Cię. NEXION znajduje narzędzia i składa z nich rozwiązanie.",
-        why:"Nie musisz nic wiedzieć wcześniej."},
-      {sel:'#gsearch', title:"Powiedz, co chcesz osiągnąć", act:"info",
-        text:"Wpisz tutaj jedną rzecz, którą chcesz załatwić — np. „chcę mniej telefonów odbierać ręcznie”.",
-        why:"Od tego zaczniemy dobierać rozwiązanie.",
-        fb:'#hamb', fbTitle:"Otwórz menu", fbAct:"info",
-        fbText:"Na telefonie kliknij ☰ w rogu — tam wpiszesz, czego szukasz, i wybierzesz sekcję.",
-        fbWhy:"Na małym ekranie wyszukiwarka jest w menu ☰."},
-      {mod:"builder", sel:'.navbtn[data-id="builder"]', title:"Resztę zrobimy razem", act:"info",
-        text:"Kliknij „AI Business Builder”, a poprowadzę Cię dalej krok po kroku.",
-        why:"Będziesz robił jedną rzecz naraz — bez pośpiechu."}
+    build:{t:"Zbuduj rozwiązanie", steps:[
+      {mod:"aiarch", sel:'#nxAaGoal', act:"input", title:"Wpisz cel", text:"Np. „CRM z automatycznym follow-upem”.", kid:"Napisz, co chcesz zbudować."},
+      {mod:"aiarch", sel:'#nxAaGen', act:"click", title:"Kliknij GENERUJ DIAGRAM", text:"Dostaniesz schemat: jakie {API}, jak połączone, co po czym.", kid:"Kliknij — dostaniesz rysunek."},
+      {mod:"arch", sel:MOD.arch.sel, title:"Schemat dla wykonawcy", text:"Architektura pokazuje cały przepływ danych — to dajesz programiście.", kid:"To mapa dla budowlańca."},
+      {mod:"audit", sel:'#nxAuGoal', title:"Sprawdź dziury, zanim zbudujesz", text:"Agent Audytu wskaże brak {limit}, obsługi błędów i ryzyka kosztów.", kid:"Sprawdź, co może się zepsuć."},
+      {mod:"account", sel:'#nxLgEmail', title:"Zapisz projekt", text:"Projekt zapisze się na Twoim koncie.", kid:"Zapisz."}
+    ]},
+    money:{t:"Zarób na API", steps:[
+      {mod:"over", sel:MOD.over.sel, title:"Ile da się zarobić", text:"Wybierz branżę i budżet — NEXION policzy potencjał przychodu.", kid:"Policz, ile możesz zarobić."},
+      {mod:"combos", sel:MOD.combos.sel, title:"Gotowe produkty z API", text:"Każdy zestaw ma linijkę 💰 — model przychodu i cenę dla klienta.", kid:"Tu są gotowe pomysły na biznes."},
+      {mod:"money", sel:MOD.money.sel, title:"Policz lejek i MRR", text:"Zmień liczby na swoje: ruch, konwersję, cenę. Zobaczysz {MRR} i {churn}.", kid:"Wpisz liczby — zobaczysz, ile wpada co miesiąc."},
+      {mod:"market", sel:'#nxMkQ', title:"Co sprzedać dalej", text:"Marketplace: gotowe {workflow}, Edge Functions i agenci AI do odsprzedaży.", kid:"Gotowe rzeczy do sprzedania."},
+      {mod:"reco", sel:MOD.reco.sel, title:"Od czego zacząć", text:"Weź pierwszą pozycję z „Najszybsze do wdrożenia”. Tylko pierwszą.", kid:"Zacznij od pierwszej."}
+    ]},
+    files:{t:"Gotowe pliki (n8n, SQL)", steps:[
+      {mod:"builder", sel:'#nxBbGoal', act:"input", title:"Wpisz pomysł", text:"Jedno zdanie wystarczy.", kid:"Napisz pomysł."},
+      {mod:"builder", sel:'#nxBbGen', act:"click", title:"Kliknij ZBUDUJ BIZNES", text:"Na końcu raportu są przyciski pobrania: {workflow} {n8n} (import do n8n), schemat bazy {SQL} i {Edge Function}.", kid:"Kliknij — na końcu będą pliki do pobrania."},
+      {mod:"market", sel:'#nxMkQ', title:"Gotowe workflow", text:"W Marketplace wybierz kategorię „Workflow n8n” — gotowce do wgrania.", kid:"Tu są gotowce."},
+      {mod:"rank", sel:'#btnJSON', m:{sel:'#mcta', text:"Eksport listy (JSON/CSV) jest w „Filtry” na dole — wygodniej pobierać na komputerze."}, title:"Eksport listy API", text:"Całą listę {API} pobierzesz jako JSON albo CSV.", kid:"Pobierz listę."}
+    ]},
+    help:{t:"Nie wiem — prowadź", steps:[
+      {center:1, title:"Spokojnie — zrobimy to razem", text:"Pomyśl o jednej rzeczy, która Cię dziś najbardziej męczy w firmie: telefony, faktury, szukanie klientów, ręczne przepisywanie danych. Od niej zaczniemy.", kid:"Pomyśl: co Cię najbardziej męczy w pracy? Od tego zaczniemy."},
+      {mod:"builder", sel:'#nxBbGoal', act:"input", title:"Wpisz to tutaj", text:"Np. „za dużo telefonów z pytaniem o termin”. NEXION dobierze rozwiązanie i policzy koszty.", kid:"Napisz to tutaj zwykłymi słowami."},
+      {sel:'#cpBtn', place:"above", title:"Albo napisz do mnie", text:"Kliknij mnie i opisz problem po swojemu — poprowadzę dalej.", kid:"Albo kliknij mnie i napisz."}
     ]}
   };
-  var CHOICES = [
-    {k:"find_api",  ic:"🔎", t:"Chcę znaleźć odpowiednie narzędzie / API"},
-    {k:"automate",  ic:"⚙️", t:"Chcę zautomatyzować firmę"},
-    {k:"build",     ic:"🧩", t:"Chcę stworzyć rozwiązanie / aplikację"},
-    {k:"what_is",   ic:"💡", t:"Co to jest NEXION? Pokaż mi"},
-    {k:"help",      ic:"🤔", t:"Nie wiem — poprowadź mnie"}
-  ];
+  var INTENTS=[["find","🔎","Chcę znaleźć narzędzie / API"],["automate","⚙️","Chcę zautomatyzować firmę"],["build","🧩","Chcę zbudować aplikację lub system"],["money","💰","Chcę na tym zarobić"],["files","📦","Chcę gotowe pliki: n8n, SQL"],["help","🤔","Nie wiem — prowadź mnie"]];
 
-  var NXG = window.NXG = {
-    __v:2, ver:"V2.1",
-    s:{flow:null,i:null,steps:null},
-    open:launch, start:startFlow, stop:stop, resume:resume, telemetry:function(){try{return JSON.parse(localStorage.getItem(TELE_KEY)||"[]")}catch(_){return[]}}
-  };
+  /* ------------------------------ STAN ------------------------------------ */
+  var S={flow:null,i:0,steps:null,usedFb:false};
+  var NXB = window.NXB = {v:"3.0", open:open, close:close, start:startFlow, stop:stop, state:S};
 
-  /* --------------------------- DOM (lazy) ---------------------------------- */
-  var built=false, elOv,elHole,elRing,elArr,elTip,elLaunch, reduce=false;
+  /* ------------------------------ DYMEK ----------------------------------- */
+  var P=null, BODY=null, HOME=null;
+  function panelOpen(){ return !!(P && P.classList.contains("on")); }
+  function setup(){
+    var p=$("#cpPanel"); if(!p) return false; if(p.__nxb) return true;
+    p.__nxb=1; P=p; p.classList.add("nxb");
+    p.setAttribute("role","dialog"); p.setAttribute("aria-label","Mózg NEXION — przewodnik i czat");
+    var head=document.createElement("div"); head.id="nxbHead";
+    head.innerHTML='<span class="ic" aria-hidden="true">🧠</span><div><div class="nm">Mózg NEXION</div><div class="sb">Pokażę Ci wszystko strzałkami</div></div>'+
+      '<button type="button" id="nxbEli" aria-pressed="'+(eli?"true":"false")+'" title="Tłumacz najprościej, jak dziecku">🧸 Mów prościej</button>'+
+      '<button type="button" id="nxbX" aria-label="Zamknij Mózg">×</button>';
+    BODY=document.createElement("div"); BODY.id="nxbBody";
+    var back=document.createElement("button"); back.type="button"; back.id="nxbBack"; back.textContent="🧭 Pokaż menu przewodnika";
+    HOME=document.createElement("div"); HOME.id="nxbHome";
+    BODY.appendChild(back); BODY.appendChild(HOME);
+    var msgs=$("#cpMsgs"), zal=$("#cpZal"), inn=$("#cpIn");
+    p.insertBefore(BODY,p.firstChild); p.insertBefore(head,BODY);
+    if(msgs) BODY.appendChild(msgs);
+    if(zal) p.appendChild(zal);
+    if(inn) p.appendChild(inn);
+    var ta=$("#cpTa"); if(ta) ta.placeholder="Napisz pytanie…";
+    $("#nxbX",head).onclick=close;
+    $("#nxbEli",head).onclick=function(){ eli=!eli; ls(K.eli,eli?"1":"0"); this.setAttribute("aria-pressed",eli?"true":"false"); renderHome(); log("eli5",{on:eli}); };
+    back.onclick=function(){ p.classList.add("nxbHome"); BODY.scrollTop=0; };
+    if(msgs && window.MutationObserver){
+      new MutationObserver(function(){ var has=!!msgs.querySelector(".cpM"); p.classList.toggle("nxbChat",has); if(has){ p.classList.remove("nxbHome"); BODY.scrollTop=BODY.scrollHeight; } }).observe(msgs,{childList:true,subtree:true,characterData:true});
+    }
+    renderHome();
+    return true;
+  }
+  function hereMod(){ var on=document.querySelector('.mod.on[id^="mod-"]'); if(on) return on.id.slice(4); var ms=document.querySelectorAll('[id^="mod-"]'); for(var i=0;i<ms.length;i++){ if(vis(ms[i])) return ms[i].id.slice(4); } return null; }
+  function txt(st){ return (eli && st.kid) ? st.kid : st.text; }
+  function renderHome(){
+    if(!HOME) return;
+    var m=hereMod(), M=m&&MOD[m], h="";
+    h+='<p class="nxbHi1">'+(eli?"Cześć! Powiedz, co chcesz zrobić — pokażę Ci palcem, gdzie kliknąć. Nic nie zepsujesz.":"Nie musisz znać NEXION ani wiedzieć, co to API. Wybierz, co chcesz zrobić — strzałki pokażą Ci dokładnie, gdzie kliknąć.")+'</p>';
+    var pr=loadProg();
+    if(pr && FLOWS[pr.flow] && pr.i<FLOWS[pr.flow].steps.length){
+      var rem=FLOWS[pr.flow].steps.length-pr.i;
+      h+='<div class="nxbResume"><div class="t">Kontynuujemy „'+esc(FLOWS[pr.flow].t)+'”? Zostało '+rem+' '+plural(rem)+'.</div><div class="r" style="display:flex;gap:6px"><button type="button" class="nxbSm g" data-a="resume">Kontynuuj</button><button type="button" class="nxbSm" data-a="forget">Zacznij od nowa</button></div></div>';
+    }
+    if(M){
+      h+='<div class="nxbHere"><div class="t">📍 Jesteś tutaj</div><div class="n">'+esc(M.n)+'</div><div class="d">'+terms(M.co)+'</div>'+
+        '<div class="r"><button type="button" class="nxbSm g" data-a="here">👉 Pokaż mi, co tu kliknąć</button>'+(M.dalej&&MOD[M.dalej]?'<button type="button" class="nxbSm" data-a="next">Dokąd dalej? → '+esc(MOD[M.dalej].n.split(" — ")[0])+'</button>':'')+'</div></div>';
+    }
+    h+='<button type="button" class="nxbBig" data-f="all">▶ Przeprowadź mnie przez całą aplikację<small>'+FLOWS.all.steps.length+' kroków · strzałka pokazuje, gdzie patrzeć i klikać</small></button>';
+    h+='<button type="button" class="nxbBig alt" data-f="api">🍽️ Co to jest API? Wytłumacz jak dziecku<small>'+FLOWS.api.steps.length+' kroków · kelner, kuchnia i dlaczego to daje przewagę</small></button>';
+    h+='<div class="nxbLbl">Albo powiedz, co chcesz zrobić</div>';
+    INTENTS.forEach(function(c){ h+='<button type="button" class="nxbChip" data-f="'+c[0]+'"><span class="i">'+c[1]+'</span>'+esc(c[2])+'</button>'; });
+    h+='<div class="nxbLbl">Słowniczek — kliknij słowo</div><div class="nxbTerms">';
+    TERMS_HOME.forEach(function(w){ h+='<button type="button" class="nxbT" data-t="'+esc(w.toLowerCase())+'" aria-pressed="false">'+esc(w)+'</button>'; });
+    h+='</div><div id="nxbDefHome"></div>';
+    h+='<div class="nxbLbl">Albo zapytaj mnie niżej własnymi słowami ⤵</div>';
+    h+='<div class="nxbFoot"><button type="button" data-a="keys">⌨️ Skróty klawiszowe</button><button type="button" data-a="reset">↺ Zacznij przewodnik od zera</button></div>';
+    HOME.innerHTML=h;
+    HOME.querySelectorAll("[data-f]").forEach(function(b){ b.onclick=function(){ startFlow(b.getAttribute("data-f")); }; });
+    HOME.querySelectorAll(".nxbT").forEach(function(b){ b.onclick=function(){ var k=b.getAttribute("data-t"), box=$("#nxbDefHome"), on=b.getAttribute("aria-pressed")==="true";
+      HOME.querySelectorAll(".nxbT").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+      if(on){ box.innerHTML=""; return; } b.setAttribute("aria-pressed","true"); box.innerHTML='<div class="nxbDef"><b>'+esc(b.textContent)+'</b> — '+esc(SL[k]||"")+'</div>'; log("term",{k:k}); }; });
+    var a=function(n,fn){ var e=HOME.querySelector('[data-a="'+n+'"]'); if(e) e.onclick=fn; };
+    a("resume",resume); a("forget",function(){ clearProg(); renderHome(); });
+    a("here",function(){ hereFlow(m); });
+    a("next",function(){ if(M&&M.dalej){ goMod(M.dalej); setTimeout(function(){ hereFlow(M.dalej); },280); } });
+    a("keys",function(){ close(); try{ if(typeof window.showHelp==="function") window.showHelp(); }catch(_){} });
+    a("reset",function(){ clearProg(); ls(K.done,null); startFlow("all"); });
+  }
+  function hereFlow(m){
+    var M=MOD[m]; if(!M) return;
+    var st=[];
+    if(!narrow()) st.push({sel:'.navbtn[data-id="'+m+'"]', place:"right", title:M.n+" — w menu", text:"Tu wchodzisz do tej sekcji. "+M.co, kid:"To ten przycisk w menu. "+M.co});
+    var ms=function(X){ return (narrow()&&X.msel)?X.msel:X.sel; };
+    st.push({mod:m, sel:ms(M), title:"Co tu zrobić", text:M.zrob, kid:M.zrob});
+    if(M.dalej&&MOD[M.dalej]) st.push({mod:M.dalej, sel:ms(MOD[M.dalej]), title:"Następny krok: "+MOD[M.dalej].n, text:MOD[M.dalej].co, kid:MOD[M.dalej].co});
+    FLOWS.__here={t:M.n, steps:st}; startFlow("__here");
+  }
+  function open(){ if(!setup()) return; hideHi(); renderHome(); if(typeof window.nxbToggle==="function") window.nxbToggle(true); else P.classList.add("on"); P.classList.remove("nxbHome"); log("open"); }
+  function close(){ if(typeof window.nxbToggle==="function") window.nxbToggle(false); else if(P) P.classList.remove("on"); }
+  NXB.onToggle=function(o){ if(o){ if(S.flow){ log("flow_to_panel",{f:S.flow,i:S.i}); hideAll(); S.flow=null; S.steps=null; } setup(); hideHi(); renderHome(); var b=$("#cpBtn"); if(b) b.classList.remove("nxbCall"); } };
+
+  /* --------------------------- SILNIK PROWADZENIA ------------------------- */
+  var built=false, OV,HOLE,RING,ARR,TIP, reduce=false, raf=0;
+  function el(id){ var d=document.createElement("div"); d.id=id; document.body.appendChild(d); return d; }
   function build(){
     if(built) return; built=true;
-    try{ reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(_){}
-    elOv=div("nxgOv"); elHole=div("nxgHole"); elRing=div("nxgRing"); elArr=div("nxgArr"); elTip=div("nxgTip");
-    elTip.setAttribute("role","dialog"); elTip.setAttribute("aria-live","polite"); elTip.setAttribute("aria-label","Przewodnik NEXION");
-    [elOv,elHole,elRing,elArr,elTip].forEach(function(e){ document.body.appendChild(e); });
-    elOv.addEventListener("click", function(e){ if(e.target===elOv) {/* keep focus; ignore */} });
-    document.addEventListener("keydown", onKey, true);
-    window.addEventListener("resize", reanchor); window.addEventListener("scroll", reanchor, true);
+    try{ reduce=matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(_){}
+    OV=el("nxbOv"); HOLE=el("nxbHole"); RING=el("nxbRing"); ARR=el("nxbArrow"); TIP=el("nxbTip");
+    TIP.setAttribute("role","dialog"); TIP.setAttribute("aria-live","polite"); TIP.setAttribute("aria-label","Mózg NEXION — krok przewodnika");
+    window.addEventListener("resize",later); window.addEventListener("scroll",later,true);
   }
-  function div(id){ var d=document.createElement("div"); d.id=id; return d; }
-  function onKey(e){ if(e.key==="Escape"){ if(elLaunch&&elLaunch.style.display!=="none"){closeLaunch();} else if(NXG.s.flow){ stop(); } } }
-
-  /* --------------------------- LAUNCHER ----------------------------------- */
-  function launch(){
-    build(); saveResumeMaybe(); dismissOnboard(); closeChatPanel();   // nie zasłaniaj przewodnika panelem/nudge'em
-    if(!elLaunch){ elLaunch=div("nxgLaunch"); document.body.appendChild(elLaunch); }
-    var prog=loadProg(), resumeHtml="";
-    if(prog && FLOWS[prog.flow] && prog.i < FLOWS[prog.flow].steps.length){
-      var rem=FLOWS[prog.flow].steps.length - prog.i;
-      resumeHtml='<div class="nxgResumeBox"><div class="nxgResumeT">Kontynuujemy? Zostały Ci '+rem+' '+plural(rem)+'.</div>'+
-        '<div class="nxgResumeBtns"><button class="nxgResume" data-act="resume">KONTYNUUJ</button>'+
-        '<button class="nxgResume2" data-act="restart">ZACZNIJ OD NOWA</button></div></div>';
-    }
-    var chips = CHOICES.map(function(c){ return '<button class="nxgChip" data-flow="'+c.k+'"><span class="nxgIc">'+c.ic+'</span>'+esc(c.t)+'</button>'; }).join("");
-    chips += '<button class="nxgChip nxgChipAlt" data-own="1"><span class="nxgIc">✍️</span>Napiszę własnymi słowami</button>';
-    elLaunch.innerHTML =
-      '<div class="nxgCard" role="dialog" aria-label="Co chcesz zrobić" aria-modal="true">'+
-        '<button class="nxgX" data-act="close" aria-label="Zamknij">×</button>'+
-        '<div class="nxgH">Co chcesz zrobić?</div>'+
-        '<div class="nxgSub">Nie musisz znać NEXION. Wybierz jedną rzecz — pokażę Ci dokładnie, gdzie kliknąć.</div>'+
-        resumeHtml+ chips +
-      '</div>';
-    elLaunch.style.display="flex";
-    elLaunch.querySelectorAll("[data-flow]").forEach(function(b){ b.onclick=function(){ closeLaunch(); startFlow(b.getAttribute("data-flow")); }; });
-    var rz=elLaunch.querySelector('[data-act="resume"]'); if(rz) rz.onclick=function(){ closeLaunch(); resume(); };
-    var rr=elLaunch.querySelector('[data-act="restart"]'); if(rr) rr.onclick=function(){ clearProg(); closeLaunch(); launch(); };
-    var ow=elLaunch.querySelector('[data-own="1"]'); if(ow) ow.onclick=function(){ closeLaunch(); ownWords(); };
-    elLaunch.querySelector('[data-act="close"]').onclick=closeLaunch;
-    var f=elLaunch.querySelector(".nxgResume")||elLaunch.querySelector(".nxgChip"); if(f) f.focus();
-    tele("guide_open");
+  function later(){ if(!S.flow||S.shown!==S.flow+":"+S.i) return; cancelAnimationFrame(raf); raf=requestAnimationFrame(function(){ var st=sv(cur()); if(!st||S.shown!==S.flow+":"+S.i) return; var t=findT(st); if(t) anchor(t,st,true); }); }
+  function cur(){ return S.steps?S.steps[S.i]:null; }
+  function startFlow(k){
+    var f=FLOWS[k]; if(!f) return;
+    build(); close(); hideHi();
+    S.flow=k; S.i=0; S.steps=f.steps;
+    log("flow_start",{f:k}); render();
   }
-  function closeLaunch(){ if(elLaunch) elLaunch.style.display="none"; }
-  function plural(n){ if(n===1) return "krok"; var d=n%10, t=n%100; return (d>=2&&d<=4&&!(t>=12&&t<=14))?"kroki":"kroków"; }
-  function ownWords(){ try{ var p=document.getElementById("cpPanel"); if(p) p.classList.add("on"); var ta=document.getElementById("cpTa"); if(ta){ ta.focus(); } tele("guide_own_words"); }catch(_){} }
-
-  /* --------------------------- FLOW ENGINE -------------------------------- */
-  function startFlow(key){
-    var f=FLOWS[key]; if(!f) return;
-    build(); NXG.s={flow:key,i:0,steps:f.steps};
-    tele("guide_flow_started",{flowKey:key});
-    render();
-  }
-  function resume(){ var p=loadProg(); if(p&&FLOWS[p.flow]){ NXG.s={flow:p.flow,i:Math.min(p.i,FLOWS[p.flow].steps.length-1),steps:FLOWS[p.flow].steps}; build(); render(); } else { launch(); } }
-  function stop(){ hide(); NXG.s={flow:null,i:null,steps:null}; tele("guide_abandoned"); }
-  function finish(){
-    var t=NXG.s.flow; hide(); clearProg(); markCompleted();
-    tele("guide_completed",{flowKey:t});
-    // sukces flow
-    elTip.className="nxgShow nxgDone"; elTip.style.left="50%"; elTip.style.top="auto"; elTip.style.bottom="24px"; elTip.style.transform="translateX(-50%)";
-    elTip.innerHTML='<div class="nxgTipIn"><div class="nxgStep">GOTOWE ✓</div><div class="nxgTitle">Świetnie — przeszedłeś przewodnik.</div>'+
-      '<div class="nxgText">Możesz teraz działać samodzielnie albo wybrać kolejną rzecz.</div>'+
-      '<div class="nxgBtns"><button class="nxgB nxgBp" data-act="more">Co jeszcze mogę zrobić?</button><button class="nxgB" data-act="end">Zamknij</button></div></div>';
-    elOv.className="nxgShow nxgDim0";
-    elTip.querySelector('[data-act="more"]').onclick=function(){ hide(); launch(); };
-    elTip.querySelector('[data-act="end"]').onclick=hide;
-    NXG.s={flow:null,i:null,steps:null};
-  }
-  function next(){ if(NXG.s.i>=NXG.s.steps.length-1){ finish(); } else { NXG.s.i++; render(); } }
-  function prev(){ if(NXG.s.i>0){ NXG.s.i--; render(); } }
-
-  function curStep(){ return NXG.s.steps ? NXG.s.steps[NXG.s.i] : null; }
-
+  function resume(){ var p=loadProg(); if(p&&FLOWS[p.flow]){ build(); close(); S.flow=p.flow; S.steps=FLOWS[p.flow].steps; S.i=Math.min(p.i,S.steps.length-1); render(); } }
+  function stop(){ hideAll(); log("flow_stop",{f:S.flow,i:S.i}); S.flow=null; S.steps=null; }
+  function next(){ if(!S.steps) return; S.dir=1; if(S.i>=S.steps.length-1) finish(); else { S.i++; render(); } }
+  function prev(){ if(S.i>0){ S.dir=-1; S.i--; render(); } }
   function render(){
-    var st=curStep(); if(!st) return;
-    saveProg();
-    tele("guide_step_started",{stepIdx:NXG.s.i});
-    if(st.mod) go(st.mod);
-    // czekamy aż moduł się przełączy / DOM się ustawi
-    setTimeout(function(){ place(st); }, st.mod?260:40);
+    var st=cur(); if(!st) return;
+    if(st.skipNarrow && narrow()){ if(S.dir<0 && S.i>0){ S.i--; } else if(S.i<S.steps.length-1){ S.i++; } else { finish(); return; } return render(); }
+    st=sv(st); S.shown=null; ARR.className=""; RING.className=""; HOLE.className=""; TIP.className=""; OV.className="on";
+    if(S.flow!=="__here") saveProg();
+    if(st.mod) goMod(st.mod);
+    setTimeout(function(){ place(st); }, st.mod?280:60);
   }
-
-  function findTarget(st){
-    // sel → mod panel/navbtn → fb (widoczny fallback np. #hamb na mobile) → recovery
-    NXG.s.usedFb=false;
-    var t = st.sel ? $(st.sel) : null;
-    if((!t || !visible(t)) && st.mod){ t = $('#mod-'+st.mod) || $('.navbtn[data-id="'+st.mod+'"]'); }
-    if((!t || !visible(t)) && st.fb){ var f=$(st.fb); if(f && visible(f)){ t=f; NXG.s.usedFb=true; } }
-    return (t&&visible(t))?t:null;
+  function loose(el){ try{ var r=el.getBoundingClientRect(), cs=getComputedStyle(el); return r.width>2&&r.height>2&&cs.display!=="none"&&cs.visibility!=="hidden"; }catch(_){ return false; } }
+  function findT(st){
+    S.usedFb=false; if(st.center) return null;
+    var t=st.sel?$(st.sel):null;
+    if(t && !st.fb && loose(t)) return t;
+    if((!t||!vis(t)) && st.fb){ var f=$(st.fb); if(f&&vis(f)){ t=f; S.usedFb=true; } }
+    if((!t||!vis(t)) && st.mod){ var m=$('#mod-'+st.mod); if(m&&vis(m)) t=m; }
+    return (t&&vis(t))?t:null;
   }
-  function eff(st){ // pola efektywne — gdy użyto fallbacku, pokaż tekst/akcję fallbacku
-    if(NXG.s.usedFb) return {title:st.fbTitle||st.title, text:st.fbText||st.text, act:st.fbAct||"info", why:st.fbWhy||st.why};
-    return {title:st.title, text:st.text, act:st.act, why:st.why};
+  function sv(st){ if(st && st.m && narrow()){ var o={}, k; for(k in st) o[k]=st[k]; for(k in st.m) o[k]=st.m[k]; delete o.m; return o; } return st; }
+  function eff(st){
+    if(S.usedFb) return {title:st.fbTitle||st.title, text:st.fbText||txt(st), act:"info", why:st.why};
+    return {title:st.title, text:txt(st), act:st.act||"info", why:st.why, html:st.html};
   }
-  function visible(el){ try{ var r=el.getBoundingClientRect(); var cs=getComputedStyle(el); return r.width>0&&r.height>0&&cs.display!=="none"&&cs.visibility!=="hidden"; }catch(_){ return false; } }
-
-  function place(st, retried){
-    var t=findTarget(st);
-    elOv.className="nxgShow";
-    if(!t){
-      // RECOVERY — cel nieobecny: spróbuj wrócić do właściwej sekcji, potem pokaż krok wyśrodkowany
-      if(st.mod && !retried){ try{ go(st.mod); }catch(_){} setTimeout(function(){ place(st, true); }, 340); return; }
-      hideSpot();
-      centerTip(st, true);
-      tele("guide_step_failed",{stepIdx:NXG.s.i, reason:"target_missing"});
-      return;
-    }
-    try{ t.scrollIntoView({behavior:reduce?"auto":"smooth", block:"center", inline:"center"}); }catch(_){ try{t.scrollIntoView();}catch(__){} }
-    setTimeout(function(){ anchor(t, st); }, reduce?0:220);
+  function place(st, again){
+    var t=findT(st);
+    if(!t && !st.center && st.mod && !again){ goMod(st.mod); setTimeout(function(){ place(st,true); },380); return; }
+    if(!t){ centerStep(st); return; }
+    try{ t.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center",inline:"nearest"}); }catch(_){ try{ t.scrollIntoView(); }catch(__){} }
+    var bi=S.i, bf=S.flow;
+    settle(t,function(){ if(S.i===bi && S.flow===bf) anchor(t,st,false); });
   }
-
-  function anchor(t, st){
-    var r=t.getBoundingClientRect(), pad=8;
-    var x=r.left-pad, y=r.top-pad, w=r.width+pad*2, h=r.height+pad*2;
-    // spotlight (box-shadow trick — ciemność wokół, dziura na elemencie)
-    elHole.className="nxgShow"; elHole.style.left=x+"px"; elHole.style.top=y+"px"; elHole.style.width=w+"px"; elHole.style.height=h+"px";
-    elRing.className="nxgShow"+(reduce?"":" nxgPulse"); elRing.style.left=x+"px"; elRing.style.top=y+"px"; elRing.style.width=w+"px"; elRing.style.height=h+"px";
-    elOv.className="nxgShow nxgDim0"; // overlay przezroczysty; ciemność robi #nxgHole
-    positionTip(r, st);
-    wireStep(t, st);
+  /* czekamy, aż przewijanie się skończy — strzałka trafia od razu w cel, bez „pływania” */
+  function settle(t,cb){ var last=null, same=0, n=0; (function poll(){ var r=t.getBoundingClientRect(), k=Math.round(r.top)+":"+Math.round(r.left); if(k===last) same++; else { same=0; last=k; } if(same>=2 || ++n>30) cb(); else setTimeout(poll,70); })(); }
+  function tipHtml(st){
+    var n=S.i+1, N=S.steps.length, e=eff(st), last=S.i>=N-1;
+    var doTxt = e.act==="click" ? "👆 Kliknij to, co pokazuje strzałka" : (e.act==="input" ? "✍️ Wpisz tekst w pole, które pokazuje strzałka" : "");
+    return '<div class="nxbIn"><div class="nxbRow"><span class="nxbStep">'+esc(FLOWS[S.flow].t)+' · krok '+n+' z '+N+'</span><button type="button" class="nxbClose" data-a="stop" aria-label="Zamknij przewodnik">×</button></div>'+
+      '<div class="nxbBar"><i style="width:'+Math.round(n/N*100)+'%"></i></div>'+
+      '<div class="nxbTitle">'+esc(e.title)+'</div>'+(e.html||"")+
+      '<div class="nxbText">'+terms(e.text)+'</div>'+
+      (doTxt?'<div class="nxbDo">'+doTxt+'</div>':'')+
+      (e.why?'<button type="button" class="nxbWhy" data-a="why">Po co to robimy?</button>':'')+
+      '<div class="nxbBtns">'+(S.i>0?'<button type="button" class="nxbB" data-a="prev">← Wstecz</button>':'')+
+      ((e.act!=="info")?'<button type="button" class="nxbB" data-a="show">Pokaż mi</button>':'')+
+      '<button type="button" class="nxbB p" data-a="'+(last?"finish":"next")+'">'+(last?"Gotowe ✓":"Dalej →")+'</button>'+
+      (last?'':'<button type="button" class="nxbSkip" data-a="stop">Zakończ</button>')+'</div></div>';
   }
-  function hideSpot(){ if(elHole)elHole.className=""; if(elRing)elRing.className=""; if(elArr)elArr.className=""; }
-
-  function tipHtml(st, noShow){
-    var total=NXG.s.steps.length, n=NXG.s.i+1, e=eff(st);
-    var actLabel = e.act==="click" ? "Kliknij wskazany przycisk" : (e.act==="input" ? "Wpisz tekst we wskazane pole" : "");
-    var showMe = (e.act!=="info" && !noShow) ? '<button class="nxgB nxgBp" data-act="show">Pokaż mi</button>' : '';
-    var whyBtn = e.why ? '<button class="nxgWhy" data-act="why">Dlaczego to robimy?</button>' : '';
-    return '<div class="nxgTipIn">'+
-      '<div class="nxgStepRow"><span class="nxgStep">Krok '+n+' z '+total+'</span>'+
-        '<button class="nxgX2" data-act="stop" aria-label="Zamknij przewodnik">×</button></div>'+
-      '<div class="nxgBar"><i style="width:'+Math.round(n/total*100)+'%"></i></div>'+
-      '<div class="nxgTitle">'+esc(e.title)+'</div>'+
-      '<div class="nxgText">'+e.text /*allow simple html example*/ +'</div>'+
-      (actLabel?'<div class="nxgAct">'+actLabel+'</div>':'')+ whyBtn +
-      '<div class="nxgBtns">'+
-        (NXG.s.i>0?'<button class="nxgB" data-act="prev">Wstecz</button>':'')+
-        showMe+
-        // DALEJ tylko dla kroków info (krok click/input sam wykrywa działanie); na końcu ZAKOŃCZ
-        ((NXG.s.i>=total-1)?'<button class="nxgB nxgBp" data-act="finish">Zakończ</button>'
-          : (e.act==="info"?'<button class="nxgB nxgBp" data-act="next">Dalej</button>':''))+
-        ((NXG.s.i>=total-1)?'':'<button class="nxgSkip" data-act="skip">Pomiń</button>')+
-      '</div></div>';
+  function bind(t,st){
+    var e=eff(st), bi=S.i, bf=S.flow, same=function(){ return S.i===bi && S.flow===bf; };
+    var b=function(a,fn){ TIP.querySelectorAll('[data-a="'+a+'"]').forEach(function(x){ x.onclick=fn; }); };
+    b("next",next); b("prev",prev); b("stop",stop); b("finish",finish);
+    b("show",function(){ if(t){ try{ t.scrollIntoView({behavior:"smooth",block:"center"}); }catch(_){} t.classList.add("nxbFlash"); setTimeout(function(){ t.classList.remove("nxbFlash"); },2000); } });
+    b("why",function(){ var w=TIP.querySelector(".nxbWhyBox"); if(w){ w.remove(); return; } var d=document.createElement("div"); d.className="nxbWhyBox"; d.textContent=e.why; TIP.querySelector(".nxbIn").insertBefore(d,TIP.querySelector(".nxbBtns")); });
+    TIP.querySelectorAll(".nxbTerm").forEach(function(x){ x.onclick=function(){ var k=x.getAttribute("data-t"), box=TIP.querySelector(".nxbWhyBox[data-t]"); if(box&&box.getAttribute("data-t")===k){ box.remove(); later(); return; } if(box) box.remove(); var d=document.createElement("div"); d.className="nxbWhyBox"; d.setAttribute("data-t",k); d.innerHTML="<b>"+esc(x.textContent)+"</b> — "+esc(SL[k]||""); TIP.querySelector(".nxbIn").insertBefore(d,TIP.querySelector(".nxbBtns")); later(); log("term",{k:k}); }; });
+    if(t && e.act==="click"){ t.addEventListener("click",function(){ if(same()) setTimeout(next,450); },{once:true}); }
+    if(t && e.act==="input"){ var inp=(t.tagName==="INPUT"||t.tagName==="TEXTAREA")?t:t.querySelector("input,textarea"); if(inp){ inp.addEventListener("keydown",function(ev){ if(ev.key==="Enter"&&same()) setTimeout(next,350); }); } }
+    var f=TIP.querySelector(".nxbB.p"); if(f) try{ f.focus({preventScroll:true}); }catch(_){}
   }
-  function bindTip(t, st){
-    var ef=eff(st);
-    function b(a,fn){ var e=elTip.querySelector('[data-act="'+a+'"]'); if(e) e.onclick=fn; }
-    b("next",next); b("prev",prev); b("stop",stop); b("finish",finish); b("skip",next);
-    b("show", function(){ if(t){ try{ t.scrollIntoView({behavior:"smooth",block:"center"}); }catch(_){} flash(t); if(ef.act==="click"){ t.classList.add("nxgFlash"); } } });
-    b("why", function(){ var w=elTip.querySelector(".nxgWhyBox"); if(w){w.remove();return;} var d=document.createElement("div"); d.className="nxgWhyBox"; d.textContent=ef.why; elTip.querySelector(".nxgTipIn").insertBefore(d, elTip.querySelector(".nxgBtns")); });
-    // auto-advance on real interaction
-    if(t && ef.act==="click"){ t.addEventListener("click", onDone, {once:true}); }
-    if(t && ef.act==="input"){ var inp = (t.tagName==="INPUT"||t.tagName==="TEXTAREA")?t:t.querySelector("input,textarea"); if(inp){ inp.addEventListener("change", onDone, {once:true}); inp.addEventListener("keydown", function(ev){ if(ev.key==="Enter") onDone(); }, {once:true}); } }
+  function centerStep(st){
+    HOLE.className=""; RING.className=""; ARR.className="";
+    OV.className="on";
+    TIP.className="on center"; TIP.style.left=""; TIP.style.top=""; TIP.innerHTML=tipHtml(st); bind(null,st);
+    S.shown=S.flow+":"+S.i;
   }
-  function onDone(){ tele("guide_step_completed",{stepIdx:NXG.s.i}); setTimeout(next, 350); }
-  function wireStep(t, st){ elTip.className="nxgShow"; elTip.innerHTML=tipHtml(st,false); bindTip(t,st); focusTip(); }
-  function centerTip(st, noShow){ elTip.className="nxgShow nxgCenter"; elTip.style.left="50%"; elTip.style.top="50%"; elTip.style.transform="translate(-50%,-50%)"; elTip.innerHTML=tipHtml(st,true)+recoveryNote(); bindTip(null,st); var rb=elTip.querySelector('[data-act="recover"]'); if(rb) rb.onclick=function(){ render(); }; focusTip(); }
-  function recoveryNote(){ return '<div class="nxgRecover">Jesteśmy w innym miejscu. Wrócę z Tobą do właściwego kroku. <button class="nxgWhy" data-act="recover">Wróć do kroku</button></div>'; }
-
-  function positionTip(r, st){
-    elTip.className="nxgShow"; elTip.style.transform=""; elTip.innerHTML=tipHtml(st,false);
-    var vw=innerWidth, vh=innerHeight, tw=Math.min(340, vw-24), th=elTip.offsetHeight||220, m=14, mobile=vw<=560;
-    elTip.style.width=tw+"px";
-    var left, top, arr; // arrow dir
-    if(mobile){
-      // na mobile: dół ekranu, element nad nim widoczny; jeśli element w dolnej połowie → góra
-      var bottomHalf = r.top > vh*0.5;
-      top = bottomHalf ? m : (vh - th - m); left = (vw-tw)/2; arr = bottomHalf?"up":"down";
+  function anchor(t,st,quiet){
+    var vw=innerWidth, vh=innerHeight, r=t.getBoundingClientRect(), pad=8;
+    if((r.right<4||r.left>vw-4) && st.mod){ var mm=$('#mod-'+st.mod); if(mm){ t=mm; r=t.getBoundingClientRect(); } }
+    var R={left:r.left-pad, top:r.top-pad, right:r.right+pad, bottom:r.bottom+pad}; R.width=R.right-R.left; R.height=R.bottom-R.top;
+    OV.className="";
+    HOLE.className="on"; RING.className="on";
+    [HOLE,RING].forEach(function(e){ e.style.left=R.left+"px"; e.style.top=R.top+"px"; e.style.width=R.width+"px"; e.style.height=R.height+"px"; });
+    if(!quiet){ TIP.className="on"; TIP.innerHTML=tipHtml(st); bind(t,st); } else { TIP.className="on"; }
+    TIP.style.transform="";
+    var tw=TIP.offsetWidth||340, th=TIP.offsetHeight||220, g=92, m=10, L, T, pl=st.place;
+    if(vw<=560){
+      var low = (R.top+R.height/2) > vh*0.5;
+      T = low ? m : (vh-th-m); L=(vw-tw)/2;
+      var cover=function(y){ return !(y+th < R.top || y > R.bottom); };
+      if(cover(T)){ var alt = low ? (vh-th-m) : m; if(!cover(alt)) T=alt; }
     } else {
-      var spaceBelow=vh-r.bottom, spaceRight=vw-r.right;
-      if(spaceBelow>th+m){ top=r.bottom+m; left=clamp(r.left, m, vw-tw-m); arr="up"; }
-      else if(r.top>th+m){ top=r.top-th-m; left=clamp(r.left,m,vw-tw-m); arr="down"; }
-      else if(spaceRight>tw+m){ left=r.right+m; top=clamp(r.top,m,vh-th-m); arr="left"; }
-      else { left=clamp(r.left-tw-m,m,vw-tw-m); top=clamp(r.top,m,vh-th-m); arr="right"; }
+      var fits={ below: vh-R.bottom > th+g, above: R.top > th+g, right: vw-R.right > tw+g, left: R.left > tw+g };
+      var order = pl ? [pl,"below","above","right","left"] : ["below","above","right","left"];
+      var pick=null; for(var i=0;i<order.length;i++){ if(fits[order[i]]){ pick=order[i]; break; } }
+      if(pick==="below"){ T=R.bottom+g; L=clamp(R.left+R.width/2-tw/2, m, vw-tw-m); }
+      else if(pick==="above"){ T=R.top-th-g; L=clamp(R.left+R.width/2-tw/2, m, vw-tw-m); }
+      else if(pick==="right"){ L=R.right+g; T=clamp(R.top+R.height/2-th/2, m, vh-th-m); }
+      else if(pick==="left"){ L=R.left-tw-g; T=clamp(R.top+R.height/2-th/2, m, vh-th-m); }
+      else { L=vw-tw-m-8; T=vh-th-m-8; if(R.right>L-20 && R.bottom>T-20){ T=m+60; } }
     }
-    elTip.style.left=left+"px"; elTip.style.top=top+"px";
-    // arrow → wskazuje element
-    elArr.className="nxgShow nxgArr-"+arr;
-    var cx=r.left+r.width/2, cy=r.top+r.height/2;
-    if(arr==="up"){ elArr.style.left=(clamp(cx,left+16,left+tw-16)-7)+"px"; elArr.style.top=(top-10)+"px"; }
-    else if(arr==="down"){ elArr.style.left=(clamp(cx,left+16,left+tw-16)-7)+"px"; elArr.style.top=(top+th)+"px"; }
-    else if(arr==="left"){ elArr.style.left=(left-10)+"px"; elArr.style.top=(clamp(cy,top+16,top+th-16)-7)+"px"; }
-    else { elArr.style.left=(left+tw)+"px"; elArr.style.top=(clamp(cy,top+16,top+th-16)-7)+"px"; }
+    TIP.style.left=Math.round(L)+"px"; TIP.style.top=Math.round(T)+"px";
+    arrow(R);
+    if(!quiet){ S.shown=S.flow+":"+S.i; [350,800,1500].forEach(function(d){ setTimeout(later,d); }); }
   }
-  function reanchor(){ var st=curStep(); if(!st||!NXG.s.flow) return; var t=findTarget(st); if(t&&visible(t)){ var r=t.getBoundingClientRect(); anchorLight(t,r,st);} }
-  function anchorLight(t,r,st){ var pad=8,x=r.left-pad,y=r.top-pad,w=r.width+pad*2,h=r.height+pad*2; elHole.style.left=x+"px";elHole.style.top=y+"px";elHole.style.width=w+"px";elHole.style.height=h+"px"; elRing.style.left=x+"px";elRing.style.top=y+"px";elRing.style.width=w+"px";elRing.style.height=h+"px"; positionTip(r,st); }
-
-  function flash(t){ t.classList.add("nxgFlash"); setTimeout(function(){ t.classList.remove("nxgFlash"); },1400); }
-  function focusTip(){ try{ var b=elTip.querySelector(".nxgBp")||elTip.querySelector(".nxgB"); if(b) b.focus(); }catch(_){} }
-  function hide(){ [elOv,elHole,elRing,elArr,elTip].forEach(function(e){ if(e) e.className=""; }); }
-
-  /* --------------------------- progress ----------------------------------- */
-  function saveProg(){ try{ localStorage.setItem(LS_KEY, JSON.stringify({flow:NXG.s.flow,i:NXG.s.i,t:Date.now()})); }catch(_){} }
-  function loadProg(){ try{ var p=JSON.parse(localStorage.getItem(LS_KEY)||"null"); if(p&&Date.now()-p.t>86400000*3) return null; return p; }catch(_){ return null; } }
-  function clearProg(){ try{ localStorage.removeItem(LS_KEY); }catch(_){} }
-  function saveResumeMaybe(){ /* placeholder for future */ }
-
-  function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
-  function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
-
-  /* --------------------------- integration -------------------------------- */
-  // Jeden Mózg: podłącz launcher pod istniejący FAB #cpBtn (pierwsze kliknięcie → V2 launcher),
-  // ale NIE łamiąc czatu — dodajemy przycisk „Przewodnik” do panelu oraz globalny hook.
-  function injectEntry(){
-    try{
-      var panel=document.getElementById("cpPanel");
-      if(panel && !document.getElementById("nxgEntry")){
-        var wrap=document.createElement("div"); wrap.id="nxgHead";
-        var b=document.createElement("button");
-        b.id="nxgEntry"; b.type="button";
-        b.innerHTML='<span class="nxgEic">🧭</span><span class="nxgEtx">POPROWADŹ MNIE KROK PO KROKU</span>';
-        b.setAttribute("aria-label","Poprowadź mnie krok po kroku przez NEXION");
-        b.onclick=function(e){ e.preventDefault(); e.stopPropagation(); launch(); };
-        var sub=document.createElement("div"); sub.id="nxgSubCta";
-        sub.textContent="Nie musisz znać NEXION. Powiedz, co chcesz zrobić, a pokażę Ci dokładnie, gdzie kliknąć.";
-        var ver=document.createElement("div"); ver.id="nxgVer"; ver.textContent="Mózg V2.1";
-        wrap.appendChild(b); wrap.appendChild(sub); wrap.appendChild(ver);
-        panel.insertBefore(wrap, panel.firstChild);  // na górze panelu czatu — jeden Mózg, jedno wejście
-        return true;
-      }
-    }catch(_){}
-    return false;
+  function exitPt(rc,x0,y0,x1,y1){ var dx=x1-x0, dy=y1-y0, t=1;
+    if(dx>0) t=Math.min(t,(rc.right-x0)/dx); if(dx<0) t=Math.min(t,(rc.left-x0)/dx);
+    if(dy>0) t=Math.min(t,(rc.bottom-y0)/dy); if(dy<0) t=Math.min(t,(rc.top-y0)/dy);
+    t=Math.max(0,Math.min(1,t)); return {x:x0+dx*t, y:y0+dy*t}; }
+  function arrow(R){
+    var tr=TIP.getBoundingClientRect();
+    var cx=R.left+R.width/2, cy=R.top+R.height/2, tx=tr.left+tr.width/2, ty=tr.top+tr.height/2;
+    var s=exitPt(tr,tx,ty,cx,cy);
+    var big={left:R.left-6,top:R.top-6,right:R.right+6,bottom:R.bottom+6};
+    var e=exitPt(big,cx,cy,s.x,s.y);
+    var dx=e.x-s.x, dy=e.y-s.y, Ln=Math.sqrt(dx*dx+dy*dy);
+    var inside = cx>tr.left&&cx<tr.right&&cy>tr.top&&cy<tr.bottom;
+    if(Ln<28 || inside){ ARR.className=""; return; }
+    var W=Math.round(Ln), h=17;
+    ARR.innerHTML='<svg viewBox="0 0 '+W+' 34" preserveAspectRatio="none"><g class="mv"><path d="M6 17 H'+(W-20)+'" stroke="#c9a6ff" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M'+(W-26)+' 4 L'+(W-3)+' 17 L'+(W-26)+' 30 Z" fill="#c9a6ff" stroke="#9D4EFF" stroke-width="2" stroke-linejoin="round"/></g></svg>';
+    ARR.style.width=W+"px"; ARR.style.left=Math.round(s.x)+"px"; ARR.style.top=Math.round(s.y-h)+"px";
+    ARR.style.transform="rotate("+Math.atan2(dy,dx)+"rad)";
+    ARR.className="on";
   }
-  function closeChatPanel(){ try{ var p=document.getElementById("cpPanel"); if(p) p.classList.remove("on"); }catch(_){} }
-  /* --- neutralizacja auto-touru V1: single-click FAB otwiera panel (bez wymogu dwukliku) --- */
-  function neutralizeV1(){ try{ if(document.cookie.indexOf("mzTur=1")<0){ document.cookie="mzTur=1; path=/; max-age=31536000"; } }catch(_){} }
-
-  /* --- delikatny onboarding pierwszego uruchomienia (raz; localStorage) --- */
-  var SEEN_KEY="nxg_onboarding_seen", DONE_KEY="nxg_onboarding_completed";
-  function onboardSeen(){ try{ return localStorage.getItem(SEEN_KEY)==="1"||localStorage.getItem(DONE_KEY)==="1"; }catch(_){ return true; } }
-  function markOnboard(){ try{ localStorage.setItem(SEEN_KEY,"1"); }catch(_){} }
-  function markCompleted(){ try{ localStorage.setItem(DONE_KEY,"1"); localStorage.setItem(SEEN_KEY,"1"); }catch(_){} }
-  function dismissOnboard(){ var c=document.getElementById("nxgOnboard"); if(c){ try{ c.remove(); }catch(_){} } markOnboard(); }
-  function introVisible(){ try{ var el=document.getElementById("nx-intro"); if(!el) return false; var cs=getComputedStyle(el); return cs.display!=="none" && !el.classList.contains("gone") && parseFloat(cs.opacity||"1")>0.05; }catch(_){ return false; } }
-  function showOnboard(depth){
-    depth=depth||0;
-    if(onboardSeen()||NXG.s.flow||document.getElementById("nxgOnboard")) return;
-    if(introVisible()){ if(depth<40) setTimeout(function(){ showOnboard(depth+1); }, 500); return; } // poczekaj aż splash zniknie
-    build();
-    var c=div("nxgOnboard"); c.setAttribute("role","dialog"); c.setAttribute("aria-label","Zacznij tutaj — przewodnik NEXION");
-    c.innerHTML='<button class="nxgOx" data-a="close" aria-label="Zamknij">×</button>'+
-      '<div class="nxgObTitle">Nie wiesz, od czego zacząć?</div>'+
-      '<div class="nxgObText">Mogę Cię poprowadzić przez NEXION krok po kroku.</div>'+
-      '<div class="nxgObBtns"><button class="nxgB nxgBp" data-a="go">POKAŻ MI</button>'+
-      '<button class="nxgB" data-a="later">PÓŹNIEJ</button></div>';
-    document.body.appendChild(c);
-    c.querySelector('[data-a="go"]').onclick=function(){ markOnboard(); try{c.remove();}catch(_){} tele("onboard_accept"); launch(); };
-    c.querySelector('[data-a="later"]').onclick=function(){ markOnboard(); try{c.remove();}catch(_){} tele("onboard_dismiss"); };
-    c.querySelector('[data-a="close"]').onclick=function(){ markOnboard(); try{c.remove();}catch(_){} tele("onboard_dismiss"); };
-    requestAnimationFrame(function(){ c.className="nxgShow"; });
-    tele("onboard_shown");
+  function hideAll(){ [OV,HOLE,RING,ARR,TIP].forEach(function(e){ if(e){ e.className=""; } }); }
+  function finish(){
+    var f=S.flow; hideAll(); if(f!=="__here"){ clearProg(); ls(K.done,"1"); }
+    log("flow_done",{f:f}); S.flow=null; S.steps=null;
+    build(); OV.className="on"; TIP.className="on center done"; TIP.style.left=""; TIP.style.top="";
+    TIP.innerHTML='<div class="nxbIn"><div class="nxbRow"><span class="nxbStep">Gotowe ✓</span><button type="button" class="nxbClose" data-a="end" aria-label="Zamknij">×</button></div>'+
+      '<div class="nxbTitle">'+(eli?"Brawo! Umiesz już więcej niż większość ludzi 🎉":"Świetnie — przeszedłeś przewodnik.")+'</div>'+
+      '<div class="nxbText">Działaj sam albo wybierz kolejną rzecz. Jestem pod fioletowym mózgiem w prawym dolnym rogu.</div>'+
+      '<div class="nxbBtns"><button type="button" class="nxbB p" data-a="more">Co jeszcze mogę zrobić?</button><button type="button" class="nxbB" data-a="end">Zamknij</button></div></div>';
+    TIP.querySelectorAll('[data-a="end"]').forEach(function(x){ x.onclick=hideAll; });
+    TIP.querySelector('[data-a="more"]').onclick=function(){ hideAll(); open(); };
   }
 
-  function killLegacyBrain(){
-    // stary Mózg V1 (mzDymek co 7 s + tour) — przekieruj jego wywołania na V2.1; elementy #mz* ukrywa CSS
-    try{ if(window.mzPrzewodnik!==launch) window.mzPrzewodnik=launch; }catch(_){}
+  /* ------------------------------ PAMIĘĆ ---------------------------------- */
+  function saveProg(){ ls(K.prog, JSON.stringify({flow:S.flow,i:S.i,t:Date.now()})); }
+  function loadProg(){ try{ var p=JSON.parse(ls(K.prog)||"null"); if(!p||Date.now()-p.t>864e5*7) return null; return p; }catch(_){ return null; } }
+  function clearProg(){ ls(K.prog,null); }
+  function plural(n){ if(n===1) return "krok"; var d=n%10,t=n%100; return (d>=2&&d<=4&&!(t>=12&&t<=14))?"kroki":"kroków"; }
+
+  /* --------------------- POWITANIE (raz, przy przycisku) ------------------ */
+  var HI=null;
+  function hideHi(){ if(HI){ HI.classList.remove("on"); var h=HI; HI=null; setTimeout(function(){ try{ h.remove(); }catch(_){} },300); ls(K.hi,"1"); } }
+  function blocked(){
+    var a=$("#nx-intro"); if(a && vis(a) && !a.classList.contains("gone")) return true;
+    var c=$("#nxc-banner"); if(c && c.classList.contains("on") && vis(c)) return true;
+    var mb=$("#modalbg"); if(mb && mb.classList.contains("on")) return true;
+    return panelOpen() || !!S.flow;
   }
-  function wireBrain(){
-    try{
-      neutralizeV1(); killLegacyBrain();
-      var btn=document.getElementById("cpBtn");
-      if(btn && !btn.__nxg){
-        btn.__nxg=1;
-        // bonus (nie wymagany): dblclick na FAB też otwiera launcher; single-click otwiera panel (natywnie).
-        btn.addEventListener("dblclick", function(e){ e.preventDefault(); e.stopPropagation(); launch(); }, true);
-        // po otwarciu panelu wstrzyknij widoczne CTA
-        btn.addEventListener("click", function(){ dismissOnboard(); setTimeout(injectEntry, 60); });
-      }
-      injectEntry();                       // spróbuj od razu (panel bywa tworzony przy starcie)
-      window.mzPrzewodnikV2 = launch;      // publiczne API (menu / onboarding / pomoc)
-    }catch(_){}
+  function greet(n){
+    n=n||0; if(ls(K.hi)==="1"||ls(K.done)==="1"||HI) return;
+    if(blocked()){ if(n<260) setTimeout(function(){ greet(n+1); },700); return; }
+    var b=$("#cpBtn"); if(b) b.classList.add("nxbCall");
+    HI=document.createElement("div"); HI.id="nxbHi"; HI.setAttribute("role","dialog"); HI.setAttribute("aria-label","Mózg NEXION — powitanie");
+    HI.innerHTML='<button type="button" class="x" aria-label="Zamknij">×</button><div class="t">Cześć! Jestem Mózg NEXION 🧠</div>'+
+      '<div class="d">Pokażę Ci całą aplikację strzałkami — krok po kroku, bez żargonu. Nawet jeśli nie wiesz, co to API.</div>'+
+      '<div class="r"><button type="button" class="nxbB p" data-a="all">Pokaż mi →</button><button type="button" class="nxbB" data-a="api">Co to API?</button></div>';
+    document.body.appendChild(HI);
+    HI.querySelector(".x").onclick=function(){ hideHi(); log("hi_close"); };
+    HI.querySelector('[data-a="all"]').onclick=function(){ hideHi(); startFlow("all"); };
+    HI.querySelector('[data-a="api"]').onclick=function(){ hideHi(); startFlow("api"); };
+    requestAnimationFrame(function(){ if(HI) HI.classList.add("on"); });
+    log("hi_show");
   }
-  function boot(){ wireBrain(); if(!onboardSeen()) setTimeout(function(){ showOnboard(0); }, 1600); }
-  if(document.readyState==="loading"){ document.addEventListener("DOMContentLoaded", boot); } else { boot(); }
-  // retry przez pierwsze ~6 s (panel/FAB tworzone asynchronicznie)
-  var _tries=0, _iv=setInterval(function(){ _tries++; wireBrain(); if(document.getElementById("nxgEntry")||_tries>30) clearInterval(_iv); }, 200);
+
+  /* -------------------------- PODŁĄCZENIE --------------------------------- */
+  document.addEventListener("keydown",function(e){ if(e.key!=="Escape") return; if(S.flow){ stop(); } else if(TIP && TIP.className.indexOf("on")>-1){ hideAll(); } else if(panelOpen()){ close(); } },true);
+  window.mzPrzewodnik = window.mzPrzewodnikV2 = window.nexionPrzewodnik = function(){ open(); };
+  window.NXG = {open:open, start:function(k){ startFlow({find_api:"find",what_is:"api"}[k]||k); }, stop:stop};
+  function wire(){
+    setup();
+    var b=$("#cpBtn"); if(b){ b.setAttribute("aria-label","Mózg NEXION — przewodnik i pomoc"); b.title="Mózg NEXION — pokażę Ci wszystko"; }
+    var hb=$("#btnHelp"); if(hb && !hb.__nxb){ hb.__nxb=1; hb.onclick=function(e){ if(e) e.preventDefault(); open(); }; hb.title="Pomoc — Mózg NEXION"; }
+  }
+  function boot(){ wire(); setTimeout(wire,0); setTimeout(function(){ greet(0); },1800); }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boot); else boot();
 })();
-
 </script>
-<!-- /NEXION MÓZG V2 -->
+<!-- /NEXION MÓZG V3 -->
 </body>
 </html>
